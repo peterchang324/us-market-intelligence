@@ -23,6 +23,12 @@
       "output_tokens": 0,
       "reports": 30,
       "web_search_calls": 0
+    },
+    "2026-12": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reports": 1,
+      "web_search_calls": 0
     }
   },
   "reports": [
@@ -8695,13 +8701,98 @@
         "web_search_calls": 0
       },
       "usage_run_id": "097cb614b74389ada2b54c4f5fe965c2c0a00e552698be45853f96cb6be4def8"
+    },
+    {
+      "generated_at": "2026-12-02T11:42:09.295770+00:00",
+      "report_date": "2026-12-02",
+      "report_id": "daily-market-report-2026-12-02",
+      "runs": [
+        {
+          "attempts": 1,
+          "duration_ms": 700,
+          "input_tokens": 0,
+          "model": "deterministic_official_sources_v2",
+          "output_tokens": 0,
+          "provider": "official_public_sources",
+          "request_id": null,
+          "request_ids": [],
+          "section": "market_news",
+          "source_count": 9,
+          "status": "success",
+          "web_search_calls": 0
+        },
+        {
+          "attempts": 1,
+          "duration_ms": 9,
+          "input_tokens": 0,
+          "model": "deterministic_official_sources_v2",
+          "output_tokens": 0,
+          "provider": "official_public_sources",
+          "request_id": null,
+          "request_ids": [],
+          "section": "global_macro",
+          "source_count": 2,
+          "status": "success",
+          "web_search_calls": 0
+        },
+        {
+          "attempts": 1,
+          "duration_ms": 5841,
+          "input_tokens": 0,
+          "model": "deterministic_official_sources_v2",
+          "output_tokens": 0,
+          "provider": "official_public_sources",
+          "request_id": null,
+          "request_ids": [],
+          "section": "earnings",
+          "source_count": 1,
+          "status": "degraded",
+          "web_search_calls": 0
+        },
+        {
+          "attempts": 1,
+          "duration_ms": 126,
+          "input_tokens": 0,
+          "model": "deterministic_official_sources_v2",
+          "output_tokens": 0,
+          "provider": "official_public_sources",
+          "request_id": null,
+          "request_ids": [],
+          "section": "research_discovery",
+          "source_count": 1,
+          "status": "success",
+          "web_search_calls": 0
+        },
+        {
+          "attempts": 1,
+          "duration_ms": 0,
+          "input_tokens": 0,
+          "model": "deterministic_official_sources_v2",
+          "output_tokens": 0,
+          "provider": "official_public_sources",
+          "request_id": null,
+          "request_ids": [],
+          "section": "knowledge_refresh",
+          "source_count": 0,
+          "status": "success",
+          "web_search_calls": 0
+        }
+      ],
+      "totals": {
+        "attempts": 5,
+        "duration_ms": 6676,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "web_search_calls": 0
+      },
+      "usage_run_id": "5b481445169e5ea6fc7e6b0eb55a81c72ac3bdc1141fcf944dd0c2821947a924"
     }
   ],
   "schema_version": "1.0",
   "totals": {
     "input_tokens": 0,
     "output_tokens": 0,
-    "reports": 102,
+    "reports": 103,
     "web_search_calls": 0
   }
 }
