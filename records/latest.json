@@ -1,43 +1,14 @@
 {
   "earnings": {
     "candidates": [],
-    "confirmed_events": [
-      {
-        "announced_on": "2026-11-05",
-        "cik": "0000096869",
-        "company_name": "TEJON RANCH CO",
-        "conference_call_at": "2026-12-03T22:00:00+00:00",
-        "confirmation_basis": "earnings_conference_call",
-        "confirmation_summary": "SEC EDGAR 中的公司公告明確安排目標日的財報電話會議:TEJON RANCH CO(TRC)的目標日為 2026-12-03。公告沒有確認業績發布的精確時間或盤前/盤後時段。另外,電話會議安排在 17:00 ET;這是會議時間,不會被冒充為業績發布時間。此記錄只證明公司已向 SEC 提交這項安排;它不提供分析師共識、價格反應或全市場完整涵蓋。",
-        "event_id": "earnings_event_bbcd4d664bcc4ce0182e",
-        "form": "8-K",
-        "release_timing": "time_not_confirmed",
-        "release_timing_label": "Release time not confirmed",
-        "scheduled_release_at": "",
-        "sources": [
-          {
-            "accessed_at": "2026-12-02T11:42:16.405447+00:00",
-            "evidence_id": "src_388b3e8d686fe16ef3f6",
-            "evidence_role": "primary",
-            "published_at": "2026-11-05T00:00:00+00:00",
-            "publisher": "U.S. Securities and Exchange Commission",
-            "quoted_fragment": "",
-            "tier": "1",
-            "title": "TEJON RANCH CO 8-K issuer announcement (0001193125-26-448635)",
-            "url": "https://www.sec.gov/Archives/edgar/data/96869/000119312526448635/d180392dex991.htm"
-          }
-        ],
-        "target_date": "2026-12-03",
-        "ticker": "TRC"
-      }
-    ],
-    "message": "Issuer announcements in recent SEC 8-K and 6-K filings confirm one or more events for the target date. Coverage is bounded, not a complete market calendar; scoring and price-direction predictions are omitted without supporting data.",
+    "confirmed_events": [],
+    "message": "The bounded SEC filing scan did not find an issuer-confirmed event for the target date. This does not mean that no company reports earnings.",
     "next_open_session": "",
-    "status": "confirmed_events_available",
-    "target_date": "2026-12-03",
+    "status": "no_confirmed_events_in_bounded_scan",
+    "target_date": "2026-12-04",
     "universe_coverage": "bounded_research"
   },
-  "generated_at": "2026-12-02T11:42:09.295770+00:00",
+  "generated_at": "2026-12-03T15:45:39.532848+00:00",
   "global_macro": {
     "affected_assets": [
       "stocks",
@@ -82,10 +53,10 @@
       "what_changed": "Federal Reserve 於 2026-11-18 發布「Minutes of the Federal Open Market Committee, October 27-28, 2026」;紀錄確認利率目標區間維持在 3-3/4 to 4 percent。與當天決議相比,紀錄新增的資訊是委員對通膨持續性、勞動市場與後續緊縮條件的分歧。",
       "why_it_matters": "政策路徑是全球跨資產定價的折現率起點。即使本次利率沒變,只要市場上調未來升息或推遲降息機率,美債、美元、股票估值與商品就可以同時重新定價。"
     },
-    "market_impact": "medium",
+    "market_impact": "low",
     "sources": [
       {
-        "accessed_at": "2026-12-02T11:42:10.564301+00:00",
+        "accessed_at": "2026-12-03T15:45:40.461771+00:00",
         "evidence_id": "src_3ff77c2a41346945a1a9",
         "evidence_role": "primary",
         "published_at": "2026-11-18T19:00:00+00:00",
@@ -96,7 +67,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
       },
       {
-        "accessed_at": "2026-12-02T11:42:10.564301+00:00",
+        "accessed_at": "2026-12-03T15:45:40.461771+00:00",
         "evidence_id": "src_dda80f9b9f97b5786d97",
         "evidence_role": "primary",
         "published_at": "2026-11-18T19:00:00+00:00",
@@ -111,17 +82,17 @@
     "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026"
   },
   "knowledge_refresh": {
-    "background": "利率期限結構研究把長期殖利率拆成未來短率預期與期限溢酬。通膨連結債券的發展,又讓分析者能進一步區分實質利率與通膨補償。這些分解方法用來避免把每一次長端利率變動都解讀成相同訊號。",
-    "concept": "殖利率曲線的三個成分",
-    "current_relevance": "將殖利率曲線當成單一訊號,容易產生過度簡化的市場敘事。成分分解能把政策路徑、通膨補償和期限供需的影響分開追蹤。即使估計本身有誤差,明確列出可能來源仍比直接推論更具可檢驗性。",
-    "example": "假設十年期殖利率為百分之四,其中預期平均短率為百分之三,期限溢酬為百分之一。若殖利率升至百分之四點五,但預期短率仍為百分之三,新增的半個百分點可先視為期限溢酬變化。這個分解不等於最終定論,卻清楚指出下一步應驗證的是期限供需而非政策預期。",
-    "explanation": "長期名目殖利率可粗略理解為預期短期實質利率、預期通膨與期限風險補償的合計。同樣上升一個百分點,可能代表成長預期、通膨預期或風險溢酬中的任一項變化。只有先辨認成分,才有可能判斷它對不同資產與融資成本的含義。"
+    "background": "銀行與企業分析長期區分短期付款能力和長期資產負債是否健全。前者是流動性問題,後者是償付能力問題,兩者可能同時發生,也可能只出現其中一種。許多危機處理失敗,源於把暫時現金缺口和資產不足混為一談。",
+    "concept": "流動性與償付能力",
+    "current_relevance": "融資期限縮短時,小小的時間錯配就可能放大成信心問題。分清兩者有助於判斷需要的是短期資金橋接、資產出售,還是更根本的資本重整。研究報告若只寫現金餘額或淨資產其中一項,往往無法完整描述風險。",
+    "example": "假設一家公司可實現資產為一百二十、總負債為一百,但本週現金只有二。若本週到期付款為八,它在帳面上仍具償付能力,卻有六的流動性缺口。若主要資產只能以九十出售,問題便從付款時間錯配轉為資產不足,處理方式也會改變。",
+    "explanation": "流動性關心資產能否及時且低折價地變成現金,償付能力則比較可實現資產價值與總負債。一個主體可能資產大於負債,卻因現金到期錯配而無法準時付款。也可能帳上現金充足,但長期負債最終仍超過可回收資產。"
   },
   "market_context": {
     "market_status": "NYSE SESSION TODAY",
-    "next_open_session": "2026-12-03",
-    "previous_session": "2026-12-01",
-    "tomorrow_date": "2026-12-03",
+    "next_open_session": "2026-12-04",
+    "previous_session": "2026-12-02",
+    "tomorrow_date": "2026-12-04",
     "tomorrow_status": "NYSE SESSION"
   },
   "market_news": [
@@ -134,7 +105,7 @@
       "attention_score": "8.2",
       "bear_case": "若就業同時轉弱、物價或薪資壓力卻未消退,市場將面對滾脹式下修與利率難以快速下降的雙重風險。消費循環、低品質信用與小型企業的盈利預期可能同時惡化。",
       "bull_case": "若就業、薪資與通膨組合指向需求仍穩定但價格壓力緩和,市場會往軟著陸定價移動。企業營收預期可獲得支撐,同時不必大幅上調折現率。",
-      "event_date": "2026-12-01",
+      "event_date": "2026-12-02",
       "impact": {
         "beneficiaries": [
           {
@@ -167,11 +138,11 @@
           }
         ],
         "professional_investor_reaction": "專業投資人會將當期數值與前值修訂、3 個月移動平均、勞參率與薪資分布一起比較,再用美債、美元與週期/防禦板塊的相對反應判斷是成長訊號還是利率訊號佔上風。",
-        "what_changed": "U.S. Bureau of Labor Statistics 於 2026-12-01 更新「Major Economic Indicators Latest Numbers」,提供可核對的勞動市場或物價快照。新資訊不只是單一標題,而是就業、失業、薪資與物價對經濟需求的共同訊號。",
+        "what_changed": "U.S. Bureau of Labor Statistics 於 2026-12-02 更新「Major Economic Indicators Latest Numbers」,提供可核對的勞動市場或物價快照。新資訊不只是單一標題,而是就業、失業、薪資與物價對經濟需求的共同訊號。",
         "why_it_matters": "勞動需求決定家戶所得與企業成本,並經由通膨與聯準會反應函數影響美國風險資產定價。「就業強、通膨降」與「就業弱、通膨高」對資產的含義完全不同,因此必須聯立讀取。"
       },
       "market_impact": "high",
-      "news_id": "news_3775d477a07061b3cfae",
+      "news_id": "news_7f690a4fc19cf01ea364",
       "score_components": [
         {
           "key": "market_size_impact",
@@ -196,10 +167,10 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-02T11:42:10.554871+00:00",
+          "accessed_at": "2026-12-03T15:45:40.296241+00:00",
           "evidence_id": "src_73950174e730f4f35cdb",
           "evidence_role": "primary",
-          "published_at": "2026-12-01T15:00:17+00:00",
+          "published_at": "2026-12-02T15:01:53+00:00",
           "publisher": "U.S. Bureau of Labor Statistics",
           "quoted_fragment": "",
           "tier": "1",
@@ -207,104 +178,8 @@
           "url": "https://www.bls.gov/bls/"
         }
       ],
-      "summary": "U.S. Bureau of Labor Statistics 於 2026-12-01 更新「Major Economic Indicators Latest Numbers」。官方摘要中可直接核對的數值包括:消費者物價指數為 +0.4%(Oct 2026)、失業率為 4.1%(Oct 2026)。 閱讀時不能只抓一個數字:通膨決定實質購買力與利率門檻,失業率、就業增量與薪資則用來判斷需求是否仍有支撐。專業投資人會把同期趨勢、前值修訂與市場預期一起比較;未經這三步,不應將單期變動當成景氣轉折。",
+      "summary": "U.S. Bureau of Labor Statistics 於 2026-12-02 更新「Major Economic Indicators Latest Numbers」。官方摘要中可直接核對的數值包括:消費者物價指數為 +0.4%(Oct 2026)、失業率為 4.1%(Oct 2026)。 閱讀時不能只抓一個數字:通膨決定實質購買力與利率門檻,失業率、就業增量與薪資則用來判斷需求是否仍有支撐。專業投資人會把同期趨勢、前值修訂與市場預期一起比較;未經這三步,不應將單期變動當成景氣轉折。",
       "title": "Major Economic Indicators Latest Numbers"
-    },
-    {
-      "affected_sectors": [
-        "Financials",
-        "Real Estate",
-        "Technology"
-      ],
-      "attention_score": "7.8",
-      "bear_case": "若通膨停滯、分歧擴大或後續委員發言強化升息門檻,短端利率與實質利率可能再上移。估值依賴遠期現金流的成長股、高槓桿借款人與長久期債券會承受較大壓力。",
-      "bull_case": "若後續通膨數據放緩、會議分歧沒有擴大,市場可能將紀錄解讀為聯準會有空間維持而非追加緊縮。這會壓低尾部升息風險,對長久期資產、住宅敏感板塊與信用利差較有利。",
-      "event_date": "2026-11-18",
-      "impact": {
-        "beneficiaries": [
-          {
-            "kind": "named_entity",
-            "name": "美國短期國債與美元現金工具",
-            "rationale": "若政策利率維持高檔或升息機率增加,前端收益率和美國利差支撐可能延長。"
-          },
-          {
-            "kind": "named_entity",
-            "name": "存款成本重定價較慢的大型銀行",
-            "rationale": "在放款收益率先上升、存款 beta 滞後的條件下,部分淨利差業務可能受益。"
-          }
-        ],
-        "indicators_to_monitor_next": [
-          "2 年期美債殖利率、聯邦基金期貨與下次會議的隱含利率機率",
-          "核心 PCE、CPI 服務項、薪資成長與中長期通膨預期",
-          "美元指數、10 年期實質利率與長久期股相對大盤的表現",
-          "後續聯準會委員發言是否重複紀錄中的緊縮門檻與風險判斷"
-        ],
-        "losers": [
-          {
-            "kind": "named_entity",
-            "name": "長久期科技與高估值成長股",
-            "rationale": "未來現金流比重高,實質利率上移會對現值與估值倍數形成較大壓力。"
-          },
-          {
-            "kind": "named_entity",
-            "name": "高槓桿房地產與浮動利率借款人",
-            "rationale": "再融資成本與利息負擔對高利率維持時間特別敏感。"
-          }
-        ],
-        "professional_investor_reaction": "利率團隊會先將紀錄與原始會後聲明逐項比較,拆出「委員分歧」與「經濟預測」的新資訊;然後通過 OIS/聯邦基金期貨、2 年期美債、實質利率和美元即時反應,確認訊號是否已被定價。",
-        "what_changed": "Federal Reserve 於 2026-11-18 發布「Minutes of the Federal Open Market Committee, October 27-28, 2026」;紀錄確認利率目標區間維持在 3-3/4 to 4 percent。與當天決議相比,紀錄新增的資訊是委員對通膨持續性、勞動市場與後續緊縮條件的分歧。",
-        "why_it_matters": "政策路徑是美國風險資產定價的折現率起點。即使本次利率沒變,只要市場上調未來升息或推遲降息機率,美債、美元、股票估值與商品就可以同時重新定價。"
-      },
-      "market_impact": "high",
-      "news_id": "news_6a2160f10f70a2a14e16",
-      "score_components": [
-        {
-          "key": "market_size_impact",
-          "value": "8.0"
-        },
-        {
-          "key": "earnings_impact",
-          "value": "6.0"
-        },
-        {
-          "key": "macro_importance",
-          "value": "9.0"
-        },
-        {
-          "key": "sector_influence",
-          "value": "8.0"
-        },
-        {
-          "key": "short_term_trading_relevance",
-          "value": "8.0"
-        }
-      ],
-      "sources": [
-        {
-          "accessed_at": "2026-12-02T11:42:10.554871+00:00",
-          "evidence_id": "src_3ff77c2a41346945a1a9",
-          "evidence_role": "primary",
-          "published_at": "2026-11-18T19:00:00+00:00",
-          "publisher": "Federal Reserve",
-          "quoted_fragment": "",
-          "tier": "1",
-          "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
-        },
-        {
-          "accessed_at": "2026-12-02T11:42:10.554871+00:00",
-          "evidence_id": "src_dda80f9b9f97b5786d97",
-          "evidence_role": "primary",
-          "published_at": "2026-11-18T19:00:00+00:00",
-          "publisher": "Federal Reserve",
-          "quoted_fragment": "",
-          "tier": "1",
-          "title": "Federal Open Market Committee meeting minutes",
-          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm"
-        }
-      ],
-      "summary": "聯準會於 2026-11-18 公布「Minutes of the Federal Open Market Committee, October 27-28, 2026」的官方紀錄。會議紀錄證實委員會將聯邦基金利率目標區間維持在 3-3/4 to 4 percent,並記載 2 位成員反對,主張上調 25 個基點。紀錄將通膨仍高於 2% 目標、勞動市場大致穩定、經濟活動仍在擴張並列,顯示政策兩難是「成長尚可」與「價格壓力未解」同時存在。在沒有完整與會者意見前,不應將「公布紀錄」本身解讀成偏鷹或偏鴿。市場真正需要重新定價的,是下一次會議前的通膨路徑與政策分歧,而不是只看新聞標題。",
-      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026"
     },
     {
       "affected_sectors": [
@@ -376,7 +251,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-02T11:42:10.554871+00:00",
+          "accessed_at": "2026-12-03T15:45:40.296241+00:00",
           "evidence_id": "src_0cd4c63abb412d81bf4d",
           "evidence_role": "primary",
           "published_at": "2026-12-01T21:00:52+00:00",
@@ -389,10 +264,83 @@
       ],
       "summary": "美國證券交易委員會(SEC)於 2026-12-01 發布「SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations」。官方起訴摘要的核心原文如下(保留英文以免規則式翻譯扭曲法律措辭):「The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively, Morgan Stanley) for violations of Regulation SBSR's transaction reporting requirements. The Commission did not impose a civil penalty in recognition of Morgan Stanley’s cooperation and remediation. \"Accurate and complete SBS reporting is an important investor-protection safeguard.」 公告中的 charged、alleged 或 complaint 代表監管機關提出的指控,不是法院終局認定,也不能被改寫成其他監管機關的處分或特定金融機構已出現資本問題。投資上的直接重點是涉案證券、募資或受託管理活動的法律與合規風險;後續應追蹤起訴文件、被告回應、法院裁定、追繳與罰款,而不是只依案件金額推論整個產業。",
       "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations"
+    },
+    {
+      "affected_sectors": [
+        "Financials",
+        "Capital Markets"
+      ],
+      "attention_score": "5.6",
+      "bear_case": "若後續調查顯示問題不是個案,或監理機關要求額外整改、罰款與營運限制,相關機構的成本與聲譽風險將上升。投資人會調高合規成本假設,並檢查同類業務是否也有控制缺口。",
+      "bull_case": "若這次官方行動將問題限制在個案並促成可驗證的整改,市場可能下調法規尾部風險。但正面判斷需要後續公告顯示沒有擴大至更多個人、產品或機構。",
+      "event_date": "2026-11-25",
+      "impact": {
+        "beneficiaries": [
+          {
+            "kind": "none_identified",
+            "name": "None identified",
+            "rationale": "現有官方事實不足以指認已經獲得可量化經濟利益的具名機構。"
+          }
+        ],
+        "indicators_to_monitor_next": [
+          "同一官方機構的後續發布、修訂、實施文件與生效時間",
+          "直接受影響資產的成交量、波動、利差與相對大盤表現",
+          "至少一個獨立一手來源對關鍵事實與影響範圍的確認"
+        ],
+        "losers": [
+          {
+            "kind": "none_identified",
+            "name": "None identified",
+            "rationale": "現有官方事實不足以指認已經承受可量化經濟損失的具名機構。"
+          }
+        ],
+        "professional_investor_reaction": "專業投資人會核對原文與既有預期,把新事實轉成可驗證的傳導路徑,再檢查價格、利率、信用或後續公告是否支持該路徑。",
+        "what_changed": "Federal Reserve 於 2026-11-25 發布「Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions」。本次沒有足夠官方內文可安全重建更多細節。 本報告已將官方事實與條件式市場推論分開。",
+        "why_it_matters": "這項更新可能透過政策、信用、成本或風險偏好影響美國風險資產定價,但官方內文沒有證明的方向與市場反應不會被當成事實。"
+      },
+      "market_impact": "medium",
+      "news_id": "news_a99d64bc69a4a3668878",
+      "score_components": [
+        {
+          "key": "market_size_impact",
+          "value": "5.0"
+        },
+        {
+          "key": "earnings_impact",
+          "value": "5.0"
+        },
+        {
+          "key": "macro_importance",
+          "value": "5.0"
+        },
+        {
+          "key": "sector_influence",
+          "value": "7.0"
+        },
+        {
+          "key": "short_term_trading_relevance",
+          "value": "6.0"
+        }
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-03T15:45:40.296241+00:00",
+          "evidence_id": "src_ba0922bc733e5eb621ec",
+          "evidence_role": "primary",
+          "published_at": "2026-11-25T20:00:00+00:00",
+          "publisher": "Federal Reserve",
+          "quoted_fragment": "",
+          "tier": "1",
+          "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"
+        }
+      ],
+      "summary": "Federal Reserve 於 2026-11-25 發布「Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions」。官方文件本次未能提供足夠內文;目前只能核對發布機構、日期與標題。 這張卡將「已確認的官方事實」與「對市場的條件式影響」分開;若原文沒有公布數值、相關決策或後續時點,本報告不會自行補齊。對投資人而言,下一步是用同一官方來源的後續公告或數據驗證方向,而不是只根據標題下單。",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions"
     }
   ],
-  "report_date": "2026-12-02",
-  "report_id": "daily-market-report-2026-12-02",
+  "report_date": "2026-12-03",
+  "report_id": "daily-market-report-2026-12-03",
   "research_discovery": {
     "applications": [
       {
@@ -419,7 +367,7 @@
     "plain_explanation": "聯準會 FEDS 官方研究目錄新增「FEDS Paper: Collateral Mobility and the Lender of Last Resort」。官方摘要確認其研究範圍以「Using confidential Federal Reserve Discount Window data from March 2023, I study collateral mobility in lender-of-last-resort lending. Banks...」開頭;本報告只把它列為待驗證的研究發現,不會在未讀取模型設定、樣本期間與穩健性檢驗前,把標題推演成投資結論。",
     "sources": [
       {
-        "accessed_at": "2026-12-02T11:42:16.532049+00:00",
+        "accessed_at": "2026-12-03T15:45:48.078199+00:00",
         "evidence_id": "src_be3cde36464de46131d0",
         "evidence_role": "primary",
         "published_at": "2026-11-24T21:58:00+00:00",
@@ -455,7 +403,7 @@
       "status": "available"
     }
   },
-  "source_cutoff_at": "2026-12-02T11:42:09.295770+00:00",
+  "source_cutoff_at": "2026-12-03T15:45:39.532848+00:00",
   "timezone": "America/New_York",
   "validation_status": "degraded"
 }
