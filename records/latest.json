@@ -2,13 +2,13 @@
   "earnings": {
     "candidates": [],
     "confirmed_events": [],
-    "message": "The bounded SEC filing scan did not find an issuer-confirmed event for the target date. This does not mean that no company reports earnings.",
-    "next_open_session": "",
-    "status": "no_confirmed_events_in_bounded_scan",
-    "target_date": "2026-12-04",
-    "universe_coverage": "bounded_research"
+    "message": "Tomorrow US market is closed. No earnings trading analysis available.",
+    "next_open_session": "2026-12-07",
+    "status": "market_closed",
+    "target_date": "2026-12-05",
+    "universe_coverage": "not_applicable"
   },
-  "generated_at": "2026-12-03T15:45:39.532848+00:00",
+  "generated_at": "2026-12-04T21:26:14.209400+00:00",
   "global_macro": {
     "affected_assets": [
       "stocks",
@@ -56,7 +56,7 @@
     "market_impact": "low",
     "sources": [
       {
-        "accessed_at": "2026-12-03T15:45:40.461771+00:00",
+        "accessed_at": "2026-12-04T21:26:15.605205+00:00",
         "evidence_id": "src_3ff77c2a41346945a1a9",
         "evidence_role": "primary",
         "published_at": "2026-11-18T19:00:00+00:00",
@@ -67,7 +67,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
       },
       {
-        "accessed_at": "2026-12-03T15:45:40.461771+00:00",
+        "accessed_at": "2026-12-04T21:26:15.605205+00:00",
         "evidence_id": "src_dda80f9b9f97b5786d97",
         "evidence_role": "primary",
         "published_at": "2026-11-18T19:00:00+00:00",
@@ -82,18 +82,18 @@
     "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026"
   },
   "knowledge_refresh": {
-    "background": "銀行與企業分析長期區分短期付款能力和長期資產負債是否健全。前者是流動性問題,後者是償付能力問題,兩者可能同時發生,也可能只出現其中一種。許多危機處理失敗,源於把暫時現金缺口和資產不足混為一談。",
-    "concept": "流動性與償付能力",
-    "current_relevance": "融資期限縮短時,小小的時間錯配就可能放大成信心問題。分清兩者有助於判斷需要的是短期資金橋接、資產出售,還是更根本的資本重整。研究報告若只寫現金餘額或淨資產其中一項,往往無法完整描述風險。",
-    "example": "假設一家公司可實現資產為一百二十、總負債為一百,但本週現金只有二。若本週到期付款為八,它在帳面上仍具償付能力,卻有六的流動性缺口。若主要資產只能以九十出售,問題便從付款時間錯配轉為資產不足,處理方式也會改變。",
-    "explanation": "流動性關心資產能否及時且低折價地變成現金,償付能力則比較可實現資產價值與總負債。一個主體可能資產大於負債,卻因現金到期錯配而無法準時付款。也可能帳上現金充足,但長期負債最終仍超過可回收資產。"
+    "background": "信用市場用相對無風險基準的額外殖利率,衡量承擔借款人風險所需的補償。這個利差不只包含預期違約損失,也可能反映流動性、風險厭惡與市場技術因素。因此利差是風險價格,而不是違約機率的直接讀數。",
+    "concept": "信用利差與違約補償",
+    "current_relevance": "企業融資成本由基準利率與信用利差共同決定,只看其中一項可能誤判壓力。利差也能補充股票市場敘事,因為債權人更直接關注下行保護和現金償付。不過,把短期流動性衝擊直接當成永久信用惡化,同樣可能造成錯誤結論。",
+    "example": "假設五年期公司債殖利率為百分之六,同期限基準殖利率為百分之四,信用利差就是兩百個基點。若公司債升至百分之七而基準維持百分之四,利差擴大到三百個基點。新增的一百個基點是信用與流動性補償上升,仍需更多證據才能判定其中有多少來自違約風險。",
+    "explanation": "信用利差等於信用工具殖利率減去可比較期限的基準殖利率。利差擴大表示額外補償提高,但原因可能是基本面轉弱,也可能只是交易流動性下降。判讀時要同時檢查違約率、回收率假設與市場供需。"
   },
   "market_context": {
     "market_status": "NYSE SESSION TODAY",
-    "next_open_session": "2026-12-04",
-    "previous_session": "2026-12-02",
-    "tomorrow_date": "2026-12-04",
-    "tomorrow_status": "NYSE SESSION"
+    "next_open_session": "2026-12-07",
+    "previous_session": "2026-12-03",
+    "tomorrow_date": "2026-12-05",
+    "tomorrow_status": "NYSE CLOSED"
   },
   "market_news": [
     {
@@ -105,7 +105,7 @@
       "attention_score": "8.2",
       "bear_case": "若就業同時轉弱、物價或薪資壓力卻未消退,市場將面對滾脹式下修與利率難以快速下降的雙重風險。消費循環、低品質信用與小型企業的盈利預期可能同時惡化。",
       "bull_case": "若就業、薪資與通膨組合指向需求仍穩定但價格壓力緩和,市場會往軟著陸定價移動。企業營收預期可獲得支撐,同時不必大幅上調折現率。",
-      "event_date": "2026-12-02",
+      "event_date": "2026-12-04",
       "impact": {
         "beneficiaries": [
           {
@@ -138,11 +138,11 @@
           }
         ],
         "professional_investor_reaction": "專業投資人會將當期數值與前值修訂、3 個月移動平均、勞參率與薪資分布一起比較,再用美債、美元與週期/防禦板塊的相對反應判斷是成長訊號還是利率訊號佔上風。",
-        "what_changed": "U.S. Bureau of Labor Statistics 於 2026-12-02 更新「Major Economic Indicators Latest Numbers」,提供可核對的勞動市場或物價快照。新資訊不只是單一標題,而是就業、失業、薪資與物價對經濟需求的共同訊號。",
+        "what_changed": "U.S. Bureau of Labor Statistics 於 2026-12-04 更新「Major Economic Indicators Latest Numbers」,提供可核對的勞動市場或物價快照。新資訊不只是單一標題,而是就業、失業、薪資與物價對經濟需求的共同訊號。",
         "why_it_matters": "勞動需求決定家戶所得與企業成本,並經由通膨與聯準會反應函數影響美國風險資產定價。「就業強、通膨降」與「就業弱、通膨高」對資產的含義完全不同,因此必須聯立讀取。"
       },
       "market_impact": "high",
-      "news_id": "news_7f690a4fc19cf01ea364",
+      "news_id": "news_831ef9f4e853310cf0a8",
       "score_components": [
         {
           "key": "market_size_impact",
@@ -167,10 +167,10 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-03T15:45:40.296241+00:00",
+          "accessed_at": "2026-12-04T21:26:15.261569+00:00",
           "evidence_id": "src_73950174e730f4f35cdb",
           "evidence_role": "primary",
-          "published_at": "2026-12-02T15:01:53+00:00",
+          "published_at": "2026-12-04T13:31:54+00:00",
           "publisher": "U.S. Bureau of Labor Statistics",
           "quoted_fragment": "",
           "tier": "1",
@@ -178,7 +178,7 @@
           "url": "https://www.bls.gov/bls/"
         }
       ],
-      "summary": "U.S. Bureau of Labor Statistics 於 2026-12-02 更新「Major Economic Indicators Latest Numbers」。官方摘要中可直接核對的數值包括:消費者物價指數為 +0.4%(Oct 2026)、失業率為 4.1%(Oct 2026)。 閱讀時不能只抓一個數字:通膨決定實質購買力與利率門檻,失業率、就業增量與薪資則用來判斷需求是否仍有支撐。專業投資人會把同期趨勢、前值修訂與市場預期一起比較;未經這三步,不應將單期變動當成景氣轉折。",
+      "summary": "U.S. Bureau of Labor Statistics 於 2026-12-04 更新「Major Economic Indicators Latest Numbers」。官方摘要中可直接核對的數值包括:消費者物價指數為 +0.4%(Oct 2026)、失業率為 4.0%(Nov 2026)。 閱讀時不能只抓一個數字:通膨決定實質購買力與利率門檻,失業率、就業增量與薪資則用來判斷需求是否仍有支撐。專業投資人會把同期趨勢、前值修訂與市場預期一起比較;未經這三步,不應將單期變動當成景氣轉折。",
       "title": "Major Economic Indicators Latest Numbers"
     },
     {
@@ -189,7 +189,7 @@
       "attention_score": "5.6",
       "bear_case": "若後續調查顯示問題不是個案,或監理機關要求額外整改、罰款與營運限制,相關機構的成本與聲譽風險將上升。投資人會調高合規成本假設,並檢查同類業務是否也有控制缺口。",
       "bull_case": "若這次官方行動將問題限制在個案並促成可驗證的整改,市場可能下調法規尾部風險。但正面判斷需要後續公告顯示沒有擴大至更多個人、產品或機構。",
-      "event_date": "2026-12-01",
+      "event_date": "2026-12-04",
       "impact": {
         "beneficiaries": [
           {
@@ -222,11 +222,11 @@
           }
         ],
         "professional_investor_reaction": "專業投資人會先讀 SEC complaint,分清楚 allegation、被告承認事項與法院已裁定事項;再核對涉案公司的公開揭露、產品曝險、客戶贖回及是否有司法部或州級平行行動。",
-        "what_changed": "美國證券交易委員會於 2026-12-01 發布「SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations」,正式提出證券法相關指控。這改變的是案件已進入公開執法程序;指控本身仍不是法院的終局事實認定。",
+        "what_changed": "美國證券交易委員會於 2026-12-04 發布「SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud」,正式提出證券法相關指控。這改變的是案件已進入公開執法程序;指控本身仍不是法院的終局事實認定。",
         "why_it_matters": "SEC 案件可能改變涉案募資、證券發行、投資顧問或客戶資產管理活動的法律成本與信任風險。個案未必影響大盤,但若揭露同類產品或控制流程的共同缺口,估值折價與資金流出就可能擴散。"
       },
       "market_impact": "medium",
-      "news_id": "news_a44c64c412e32a7f6dbb",
+      "news_id": "news_8fe6f2f0297875af0ea4",
       "score_components": [
         {
           "key": "market_size_impact",
@@ -251,19 +251,19 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-03T15:45:40.296241+00:00",
-          "evidence_id": "src_0cd4c63abb412d81bf4d",
+          "accessed_at": "2026-12-04T21:26:15.261569+00:00",
+          "evidence_id": "src_f666b173d948d421e2b4",
           "evidence_role": "primary",
-          "published_at": "2026-12-01T21:00:52+00:00",
+          "published_at": "2026-12-04T11:47:02+00:00",
           "publisher": "U.S. Securities and Exchange Commission",
           "quoted_fragment": "",
           "tier": "1",
-          "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations"
+          "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud"
         }
       ],
-      "summary": "美國證券交易委員會(SEC)於 2026-12-01 發布「SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations」。官方起訴摘要的核心原文如下(保留英文以免規則式翻譯扭曲法律措辭):「The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively, Morgan Stanley) for violations of Regulation SBSR's transaction reporting requirements. The Commission did not impose a civil penalty in recognition of Morgan Stanley’s cooperation and remediation. \"Accurate and complete SBS reporting is an important investor-protection safeguard.」 公告中的 charged、alleged 或 complaint 代表監管機關提出的指控,不是法院終局認定,也不能被改寫成其他監管機關的處分或特定金融機構已出現資本問題。投資上的直接重點是涉案證券、募資或受託管理活動的法律與合規風險;後續應追蹤起訴文件、被告回應、法院裁定、追繳與罰款,而不是只依案件金額推論整個產業。",
-      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations"
+      "summary": "美國證券交易委員會(SEC)於 2026-12-04 發布「SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud」。官方起訴摘要的核心原文如下(保留英文以免規則式翻譯扭曲法律措辭):「The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial condition and the extent to which it obtained securities of U.S. companies for customers. According to the SEC’s complaint, from at least 2019 through the present, Freedom and Turlov deceptively portrayed the company’s brokerage business, which operated through its wholly owned subsidiaries located overseas, as a gateway to U.S. capital markets and a provider of U.S. securities.」 公告中的 charged、alleged 或 complaint 代表監管機關提出的指控,不是法院終局認定,也不能被改寫成其他監管機關的處分或特定金融機構已出現資本問題。投資上的直接重點是涉案證券、募資或受託管理活動的法律與合規風險;後續應追蹤起訴文件、被告回應、法院裁定、追繳與罰款,而不是只依案件金額推論整個產業。",
+      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud"
     },
     {
       "affected_sectors": [
@@ -273,33 +273,44 @@
       "attention_score": "5.6",
       "bear_case": "若後續調查顯示問題不是個案,或監理機關要求額外整改、罰款與營運限制,相關機構的成本與聲譽風險將上升。投資人會調高合規成本假設,並檢查同類業務是否也有控制缺口。",
       "bull_case": "若這次官方行動將問題限制在個案並促成可驗證的整改,市場可能下調法規尾部風險。但正面判斷需要後續公告顯示沒有擴大至更多個人、產品或機構。",
-      "event_date": "2026-11-25",
+      "event_date": "2026-12-04",
       "impact": {
         "beneficiaries": [
           {
-            "kind": "none_identified",
-            "name": "None identified",
-            "rationale": "現有官方事實不足以指認已經獲得可量化經濟利益的具名機構。"
+            "kind": "named_entity",
+            "name": "受證券法與資訊揭露制度保護的投資人",
+            "rationale": "公開起訴文件可增加案件事實、涉案產品與救濟要求的可核查性。"
+          },
+          {
+            "kind": "named_entity",
+            "name": "具透明費用與強健合規控制的同業",
+            "rationale": "若投資人提高對揭露、託管與銷售行為的要求,控制較完整的業者相對風險可能下降。"
           }
         ],
         "indicators_to_monitor_next": [
-          "同一官方機構的後續發布、修訂、實施文件與生效時間",
-          "直接受影響資產的成交量、波動、利差與相對大盤表現",
-          "至少一個獨立一手來源對關鍵事實與影響範圍的確認"
+          "SEC complaint 的具體法律請求、涉案期間、產品、金額與被告答辯",
+          "法院禁令、資產凍結、追繳、民事罰款及和解是否實際發生",
+          "涉案或相似業者的資金流、客戶揭露、8-K/10-Q 法律程序與合規整改",
+          "其他監管或執法機關是否就同一事實採取平行行動"
         ],
         "losers": [
           {
-            "kind": "none_identified",
-            "name": "None identified",
-            "rationale": "現有官方事實不足以指認已經承受可量化經濟損失的具名機構。"
+            "kind": "named_entity",
+            "name": "公告中被 SEC 起訴的個人與實體",
+            "rationale": "即使案件尚未判決,公開訴訟仍會帶來抗辯成本、業務限制與聲譽壓力。"
+          },
+          {
+            "kind": "named_entity",
+            "name": "與涉案產品或控制流程高度相似的業者",
+            "rationale": "若後續文件顯示問題具有共通性,同業可能面臨更嚴格審查、資金流出或合規成本上升。"
           }
         ],
-        "professional_investor_reaction": "專業投資人會核對原文與既有預期,把新事實轉成可驗證的傳導路徑,再檢查價格、利率、信用或後續公告是否支持該路徑。",
-        "what_changed": "Federal Reserve 於 2026-11-25 發布「Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions」。本次沒有足夠官方內文可安全重建更多細節。 本報告已將官方事實與條件式市場推論分開。",
-        "why_it_matters": "這項更新可能透過政策、信用、成本或風險偏好影響美國風險資產定價,但官方內文沒有證明的方向與市場反應不會被當成事實。"
+        "professional_investor_reaction": "專業投資人會先讀 SEC complaint,分清楚 allegation、被告承認事項與法院已裁定事項;再核對涉案公司的公開揭露、產品曝險、客戶贖回及是否有司法部或州級平行行動。",
+        "what_changed": "美國證券交易委員會於 2026-12-04 發布「SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications」,正式提出證券法相關指控。這改變的是案件已進入公開執法程序;指控本身仍不是法院的終局事實認定。",
+        "why_it_matters": "SEC 案件可能改變涉案募資、證券發行、投資顧問或客戶資產管理活動的法律成本與信任風險。個案未必影響大盤,但若揭露同類產品或控制流程的共同缺口,估值折價與資金流出就可能擴散。"
       },
       "market_impact": "medium",
-      "news_id": "news_a99d64bc69a4a3668878",
+      "news_id": "news_e136cc48f61e0ee57f93",
       "score_components": [
         {
           "key": "market_size_impact",
@@ -324,23 +335,23 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-03T15:45:40.296241+00:00",
-          "evidence_id": "src_ba0922bc733e5eb621ec",
+          "accessed_at": "2026-12-04T21:26:15.261569+00:00",
+          "evidence_id": "src_e21102bb87482ecf2309",
           "evidence_role": "primary",
-          "published_at": "2026-11-25T20:00:00+00:00",
-          "publisher": "Federal Reserve",
+          "published_at": "2026-12-04T13:55:00+00:00",
+          "publisher": "U.S. Securities and Exchange Commission",
           "quoted_fragment": "",
           "tier": "1",
-          "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"
+          "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
         }
       ],
-      "summary": "Federal Reserve 於 2026-11-25 發布「Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions」。官方文件本次未能提供足夠內文;目前只能核對發布機構、日期與標題。 這張卡將「已確認的官方事實」與「對市場的條件式影響」分開;若原文沒有公布數值、相關決策或後續時點,本報告不會自行補齊。對投資人而言,下一步是用同一官方來源的後續公告或數據驗證方向,而不是只根據標題下單。",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions"
+      "summary": "美國證券交易委員會(SEC)於 2026-12-04 發布「SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications」。官方起訴摘要的核心原文如下(保留英文以免規則式翻譯扭曲法律措辭):「The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to settle the SEC’s charge that it failed to comply with a Nasdaq listing rule when reviewing microcap IPO applications. As described in the SEC’s order, Nasdaq has broad discretionary authority under its Listing Rule 5101, which empowers Nasdaq to deny a listing or impose additional requirements when a listing may be inadvisable or unwarranted. The order further notes that Nasdaq proposed and adopted certain rule changes intended to address the potential risks associated with volatile trading in microcap securities.」 公告中的 charged、alleged 或 complaint 代表監管機關提出的指控,不是法院終局認定,也不能被改寫成其他監管機關的處分或特定金融機構已出現資本問題。投資上的直接重點是涉案證券、募資或受託管理活動的法律與合規風險;後續應追蹤起訴文件、被告回應、法院裁定、追繳與罰款,而不是只依案件金額推論整個產業。",
+      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications"
     }
   ],
-  "report_date": "2026-12-03",
-  "report_id": "daily-market-report-2026-12-03",
+  "report_date": "2026-12-04",
+  "report_id": "daily-market-report-2026-12-04",
   "research_discovery": {
     "applications": [
       {
@@ -367,7 +378,7 @@
     "plain_explanation": "聯準會 FEDS 官方研究目錄新增「FEDS Paper: Collateral Mobility and the Lender of Last Resort」。官方摘要確認其研究範圍以「Using confidential Federal Reserve Discount Window data from March 2023, I study collateral mobility in lender-of-last-resort lending. Banks...」開頭;本報告只把它列為待驗證的研究發現,不會在未讀取模型設定、樣本期間與穩健性檢驗前,把標題推演成投資結論。",
     "sources": [
       {
-        "accessed_at": "2026-12-03T15:45:48.078199+00:00",
+        "accessed_at": "2026-12-04T21:26:15.739940+00:00",
         "evidence_id": "src_be3cde36464de46131d0",
         "evidence_role": "primary",
         "published_at": "2026-11-24T21:58:00+00:00",
@@ -383,8 +394,8 @@
   "schema_version": "1.0",
   "section_statuses": {
     "earnings": {
-      "detail": "Bounded SEC earnings coverage is degraded because the following source material was unavailable: one or more matching SEC filing documents. This is not a complete market calendar.",
-      "status": "degraded"
+      "detail": "",
+      "status": "available"
     },
     "global_macro": {
       "detail": "This run considers genuine source releases from the prior 30 calendar days for Global Macro; the selected event date remains visible.",
@@ -403,7 +414,7 @@
       "status": "available"
     }
   },
-  "source_cutoff_at": "2026-12-03T15:45:39.532848+00:00",
+  "source_cutoff_at": "2026-12-04T21:26:14.209400+00:00",
   "timezone": "America/New_York",
-  "validation_status": "degraded"
+  "validation_status": "valid"
 }
