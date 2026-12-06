@@ -1,17 +1,25 @@
 {
-  "generated_at": "2026-12-05T21:13:56.235033+00:00",
+  "generated_at": "2026-12-06T21:10:37.364360+00:00",
   "latest": {
-    "dated_sha256": "469605ebb71a17a9194ad444c6c7a1112d3bfc9a50415c0304f9f345ad6feb1f",
-    "generated_at": "2026-12-05T21:13:56.235033+00:00",
-    "href": "reports/daily_market_report_2026-12-05.html",
-    "latest_sha256": "469605ebb71a17a9194ad444c6c7a1112d3bfc9a50415c0304f9f345ad6feb1f",
-    "report_date": "2026-12-05",
-    "report_id": "daily-market-report-2026-12-05",
+    "dated_sha256": "58d08dbf425d63a2a21d41cbc0abba1506c2424d9fdc705763db0b186b8e54e3",
+    "generated_at": "2026-12-06T21:10:37.364360+00:00",
+    "href": "reports/daily_market_report_2026-12-06.html",
+    "latest_sha256": "58d08dbf425d63a2a21d41cbc0abba1506c2424d9fdc705763db0b186b8e54e3",
+    "report_date": "2026-12-06",
+    "report_id": "daily-market-report-2026-12-06",
     "schema_version": "1.0",
-    "sha256": "469605ebb71a17a9194ad444c6c7a1112d3bfc9a50415c0304f9f345ad6feb1f"
+    "sha256": "58d08dbf425d63a2a21d41cbc0abba1506c2424d9fdc705763db0b186b8e54e3"
   },
   "manifest_version": "1.0",
   "reports": [
+    {
+      "generated_at": "2026-12-06T21:10:37.364360+00:00",
+      "href": "reports/daily_market_report_2026-12-06.html",
+      "report_date": "2026-12-06",
+      "report_id": "daily-market-report-2026-12-06",
+      "schema_version": "1.0",
+      "sha256": "58d08dbf425d63a2a21d41cbc0abba1506c2424d9fdc705763db0b186b8e54e3"
+    },
     {
       "generated_at": "2026-12-05T21:13:56.235033+00:00",
       "href": "reports/daily_market_report_2026-12-05.html",
@@ -67,14 +75,6 @@
       "report_id": "daily-market-report-2026-11-28",
       "schema_version": "1.0",
       "sha256": "38c091418220ffb71f09271088ed2a345b2ab09d5240f129179ed86892844a43"
-    },
-    {
-      "generated_at": "2026-11-27T21:53:17.447903+00:00",
-      "href": "reports/daily_market_report_2026-11-27.html",
-      "report_date": "2026-11-27",
-      "report_id": "daily-market-report-2026-11-27",
-      "schema_version": "1.0",
-      "sha256": "e242a5138338ff46d1e47763e930ff84dcdb4eda830adf94f65123d25283b218"
     }
   ],
   "retention": {
