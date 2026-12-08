@@ -1,14 +1,71 @@
 {
   "earnings": {
     "candidates": [],
-    "confirmed_events": [],
-    "message": "The bounded SEC filing scan did not find an issuer-confirmed event for the target date. This does not mean that no company reports earnings.",
+    "confirmed_events": [
+      {
+        "announced_on": "2026-12-08",
+        "cik": "0001634117",
+        "company_name": "Barnes & Noble Education, Inc.",
+        "conference_call_at": "2026-12-09T13:30:00+00:00",
+        "confirmation_basis": "earnings_conference_call",
+        "confirmation_summary": "SEC EDGAR 中的公司公告明確安排目標日的財報電話會議:Barnes & Noble Education, Inc.(BNED)的目標日為 2026-12-09。公告沒有確認業績發布的精確時間或盤前/盤後時段。另外,電話會議安排在 08:30 ET;這是會議時間,不會被冒充為業績發布時間。此記錄只證明公司已向 SEC 提交這項安排;它不提供分析師共識、價格反應或全市場完整涵蓋。",
+        "event_id": "earnings_event_5eddde0331268a3250cd",
+        "form": "8-K",
+        "release_timing": "time_not_confirmed",
+        "release_timing_label": "Release time not confirmed",
+        "scheduled_release_at": "",
+        "sources": [
+          {
+            "accessed_at": "2026-12-08T23:59:01.071127+00:00",
+            "evidence_id": "src_51de501b009e4dc3a665",
+            "evidence_role": "primary",
+            "published_at": "2026-12-08T00:00:00+00:00",
+            "publisher": "U.S. Securities and Exchange Commission",
+            "quoted_fragment": "",
+            "tier": "1",
+            "title": "Barnes & Noble Education, Inc. 8-K issuer announcement (0001634117-26-000124)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1634117/000163411726000124/exhibit991-fy27ytdq2earnin.htm"
+          }
+        ],
+        "target_date": "2026-12-09",
+        "ticker": "BNED"
+      },
+      {
+        "announced_on": "2026-11-24",
+        "cik": "0000885639",
+        "company_name": "KOHLS Corp",
+        "conference_call_at": "2026-12-09T14:00:00+00:00",
+        "confirmation_basis": "earnings_conference_call",
+        "confirmation_summary": "SEC EDGAR 中的公司公告明確安排目標日的財報電話會議:KOHLS Corp(KSS)的目標日為 2026-12-09。公告沒有確認業績發布的精確時間或盤前/盤後時段。另外,電話會議安排在 09:00 ET;這是會議時間,不會被冒充為業績發布時間。此記錄只證明公司已向 SEC 提交這項安排;它不提供分析師共識、價格反應或全市場完整涵蓋。",
+        "event_id": "earnings_event_e5c8f67032fb212b34a8",
+        "form": "8-K",
+        "release_timing": "time_not_confirmed",
+        "release_timing_label": "Release time not confirmed",
+        "scheduled_release_at": "",
+        "sources": [
+          {
+            "accessed_at": "2026-12-08T23:59:01.071127+00:00",
+            "evidence_id": "src_3b34c80e6bef15d3fd57",
+            "evidence_role": "primary",
+            "published_at": "2026-11-24T00:00:00+00:00",
+            "publisher": "U.S. Securities and Exchange Commission",
+            "quoted_fragment": "",
+            "tier": "1",
+            "title": "KOHLS Corp 8-K issuer announcement (0001193125-26-473133)",
+            "url": "https://www.sec.gov/Archives/edgar/data/885639/000119312526473133/d168523dex991.htm"
+          }
+        ],
+        "target_date": "2026-12-09",
+        "ticker": "KSS"
+      }
+    ],
+    "message": "Issuer announcements in recent SEC 8-K and 6-K filings confirm one or more events for the target date. Coverage is bounded, not a complete market calendar; scoring and price-direction predictions are omitted without supporting data.",
     "next_open_session": "",
-    "status": "no_confirmed_events_in_bounded_scan",
-    "target_date": "2026-12-08",
+    "status": "confirmed_events_available",
+    "target_date": "2026-12-09",
     "universe_coverage": "bounded_research"
   },
-  "generated_at": "2026-12-08T02:53:06.292081+00:00",
+  "generated_at": "2026-12-08T23:58:50.088340+00:00",
   "global_macro": {
     "affected_assets": [
       "stocks",
@@ -56,7 +113,7 @@
     "market_impact": "low",
     "sources": [
       {
-        "accessed_at": "2026-12-08T02:53:07.949395+00:00",
+        "accessed_at": "2026-12-08T23:58:52.535519+00:00",
         "evidence_id": "src_3ff77c2a41346945a1a9",
         "evidence_role": "primary",
         "published_at": "2026-11-18T19:00:00+00:00",
@@ -67,7 +124,7 @@
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
       },
       {
-        "accessed_at": "2026-12-08T02:53:07.949395+00:00",
+        "accessed_at": "2026-12-08T23:58:52.535519+00:00",
         "evidence_id": "src_dda80f9b9f97b5786d97",
         "evidence_role": "primary",
         "published_at": "2026-11-18T19:00:00+00:00",
@@ -82,17 +139,17 @@
     "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026"
   },
   "knowledge_refresh": {
-    "background": "營運資金管理用庫存、應收帳款與應付帳款的周轉天數,描述現金被營運流程占用多久。現金轉換週期把三者放入同一框架,連結損益成長與資產負債表需求。它讓分析者看到會計收入增加是否同時消耗更多現金。",
-    "concept": "現金轉換週期",
-    "current_relevance": "快速成長若伴隨應收與庫存更快上升,可能出現帳面獲利增加但自由現金流下降。拆解三個天數能辨認現金壓力來自銷售條件、備貨策略還是付款安排。跨期比較時還應控制季節性與業務組合,避免把正常波動當成結構惡化。",
-    "example": "假設庫存天數六十、應收天數四十五、應付天數三十,現金轉換週期為七十五天。若庫存管理改善五天而其他條件不變,週期縮短到七十天。這表示每輪營運少占用五天資金,但仍需確認改善不是靠缺貨換來。",
-    "explanation": "現金轉換週期約等於庫存天數加應收天數,再減去應付天數。週期越長,通常代表每一輪營運需要墊付資金更久。但過度壓低庫存或延後付款也可能傷害服務品質與供應商關係,因此不能只追求最小值。"
+    "background": "企業金融把價值創造連結到投入資本報酬率是否高於資金成本。成長本身不是充分條件,因為低報酬的新投資可能擴大規模卻稀釋經濟價值。長期成長率則可近似理解為再投資率乘以新增資本報酬率。",
+    "concept": "投入資本報酬率與再投資",
+    "current_relevance": "收入成長容易吸引注意,但資本密集度與新增項目的報酬決定成長是否真正累積價值。成熟業務與新業務的報酬率可能不同,因此歷史平均不一定代表下一筆投資。研究時明示再投資假設,也能避免同時假設高成長和不切實際的低資本需求。",
+    "example": "假設某業務把百分之四十的營運利益再投資,新增資本報酬率為百分之十五。可持續成長的粗略估計是零點四乘零點一五,也就是百分之六。若新增報酬率降到百分之八,同樣再投資率只支持約百分之三點二的成長。",
+    "explanation": "投入資本報酬率衡量營運稅後利益相對於支撐營運所需資本的效率。再投資率回答有多少利益被留在業務中,而新增資本報酬率回答這些資金用得多有效。只有把兩者合看,才能區分高品質成長與昂貴擴張。"
   },
   "market_context": {
     "market_status": "NYSE SESSION TODAY",
-    "next_open_session": "2026-12-08",
-    "previous_session": "2026-12-04",
-    "tomorrow_date": "2026-12-08",
+    "next_open_session": "2026-12-09",
+    "previous_session": "2026-12-07",
+    "tomorrow_date": "2026-12-09",
     "tomorrow_status": "NYSE SESSION"
   },
   "market_news": [
@@ -105,7 +162,7 @@
       "attention_score": "8.2",
       "bear_case": "若就業同時轉弱、物價或薪資壓力卻未消退,市場將面對滾脹式下修與利率難以快速下降的雙重風險。消費循環、低品質信用與小型企業的盈利預期可能同時惡化。",
       "bull_case": "若就業、薪資與通膨組合指向需求仍穩定但價格壓力緩和,市場會往軟著陸定價移動。企業營收預期可獲得支撐,同時不必大幅上調折現率。",
-      "event_date": "2026-12-04",
+      "event_date": "2026-12-08",
       "impact": {
         "beneficiaries": [
           {
@@ -138,11 +195,11 @@
           }
         ],
         "professional_investor_reaction": "專業投資人會將當期數值與前值修訂、3 個月移動平均、勞參率與薪資分布一起比較,再用美債、美元與週期/防禦板塊的相對反應判斷是成長訊號還是利率訊號佔上風。",
-        "what_changed": "U.S. Bureau of Labor Statistics 於 2026-12-04 更新「Major Economic Indicators Latest Numbers」,提供可核對的勞動市場或物價快照。新資訊不只是單一標題,而是就業、失業、薪資與物價對經濟需求的共同訊號。",
+        "what_changed": "U.S. Bureau of Labor Statistics 於 2026-12-08 更新「Major Economic Indicators Latest Numbers」,提供可核對的勞動市場或物價快照。新資訊不只是單一標題,而是就業、失業、薪資與物價對經濟需求的共同訊號。",
         "why_it_matters": "勞動需求決定家戶所得與企業成本,並經由通膨與聯準會反應函數影響美國風險資產定價。「就業強、通膨降」與「就業弱、通膨高」對資產的含義完全不同,因此必須聯立讀取。"
       },
       "market_impact": "high",
-      "news_id": "news_831ef9f4e853310cf0a8",
+      "news_id": "news_1d64c222f99517f4d9d6",
       "score_components": [
         {
           "key": "market_size_impact",
@@ -167,10 +224,10 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-08T02:53:07.625957+00:00",
+          "accessed_at": "2026-12-08T23:58:52.197915+00:00",
           "evidence_id": "src_73950174e730f4f35cdb",
           "evidence_role": "primary",
-          "published_at": "2026-12-04T13:31:54+00:00",
+          "published_at": "2026-12-08T13:30:12+00:00",
           "publisher": "U.S. Bureau of Labor Statistics",
           "quoted_fragment": "",
           "tier": "1",
@@ -178,7 +235,7 @@
           "url": "https://www.bls.gov/bls/"
         }
       ],
-      "summary": "U.S. Bureau of Labor Statistics 於 2026-12-04 更新「Major Economic Indicators Latest Numbers」。官方摘要中可直接核對的數值包括:消費者物價指數為 +0.4%(Oct 2026)、失業率為 4.0%(Nov 2026)。 閱讀時不能只抓一個數字:通膨決定實質購買力與利率門檻,失業率、就業增量與薪資則用來判斷需求是否仍有支撐。專業投資人會把同期趨勢、前值修訂與市場預期一起比較;未經這三步,不應將單期變動當成景氣轉折。",
+      "summary": "U.S. Bureau of Labor Statistics 於 2026-12-08 更新「Major Economic Indicators Latest Numbers」。官方摘要中可直接核對的數值包括:消費者物價指數為 +0.4%(Oct 2026)、失業率為 4.0%(Nov 2026)。 閱讀時不能只抓一個數字:通膨決定實質購買力與利率門檻,失業率、就業增量與薪資則用來判斷需求是否仍有支撐。專業投資人會把同期趨勢、前值修訂與市場預期一起比較;未經這三步,不應將單期變動當成景氣轉折。",
       "title": "Major Economic Indicators Latest Numbers"
     },
     {
@@ -189,44 +246,33 @@
       "attention_score": "5.6",
       "bear_case": "若後續調查顯示問題不是個案,或監理機關要求額外整改、罰款與營運限制,相關機構的成本與聲譽風險將上升。投資人會調高合規成本假設,並檢查同類業務是否也有控制缺口。",
       "bull_case": "若這次官方行動將問題限制在個案並促成可驗證的整改,市場可能下調法規尾部風險。但正面判斷需要後續公告顯示沒有擴大至更多個人、產品或機構。",
-      "event_date": "2026-12-07",
+      "event_date": "2026-12-08",
       "impact": {
         "beneficiaries": [
           {
-            "kind": "named_entity",
-            "name": "受證券法與資訊揭露制度保護的投資人",
-            "rationale": "公開起訴文件可增加案件事實、涉案產品與救濟要求的可核查性。"
-          },
-          {
-            "kind": "named_entity",
-            "name": "具透明費用與強健合規控制的同業",
-            "rationale": "若投資人提高對揭露、託管與銷售行為的要求,控制較完整的業者相對風險可能下降。"
+            "kind": "none_identified",
+            "name": "None identified",
+            "rationale": "現有官方事實不足以指認已經獲得可量化經濟利益的具名機構。"
           }
         ],
         "indicators_to_monitor_next": [
-          "SEC complaint 的具體法律請求、涉案期間、產品、金額與被告答辯",
-          "法院禁令、資產凍結、追繳、民事罰款及和解是否實際發生",
-          "涉案或相似業者的資金流、客戶揭露、8-K/10-Q 法律程序與合規整改",
-          "其他監管或執法機關是否就同一事實採取平行行動"
+          "同一官方機構的後續發布、修訂、實施文件與生效時間",
+          "直接受影響資產的成交量、波動、利差與相對大盤表現",
+          "至少一個獨立一手來源對關鍵事實與影響範圍的確認"
         ],
         "losers": [
           {
-            "kind": "named_entity",
-            "name": "公告中被 SEC 起訴的個人與實體",
-            "rationale": "即使案件尚未判決,公開訴訟仍會帶來抗辯成本、業務限制與聲譽壓力。"
-          },
-          {
-            "kind": "named_entity",
-            "name": "與涉案產品或控制流程高度相似的業者",
-            "rationale": "若後續文件顯示問題具有共通性,同業可能面臨更嚴格審查、資金流出或合規成本上升。"
+            "kind": "none_identified",
+            "name": "None identified",
+            "rationale": "現有官方事實不足以指認已經承受可量化經濟損失的具名機構。"
           }
         ],
-        "professional_investor_reaction": "專業投資人會先讀 SEC complaint,分清楚 allegation、被告承認事項與法院已裁定事項;再核對涉案公司的公開揭露、產品曝險、客戶贖回及是否有司法部或州級平行行動。",
-        "what_changed": "美國證券交易委員會於 2026-12-07 發布「SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors」,正式提出證券法相關指控。這改變的是案件已進入公開執法程序;指控本身仍不是法院的終局事實認定。",
-        "why_it_matters": "SEC 案件可能改變涉案募資、證券發行、投資顧問或客戶資產管理活動的法律成本與信任風險。個案未必影響大盤,但若揭露同類產品或控制流程的共同缺口,估值折價與資金流出就可能擴散。"
+        "professional_investor_reaction": "專業投資人會核對原文與既有預期,把新事實轉成可驗證的傳導路徑,再檢查價格、利率、信用或後續公告是否支持該路徑。",
+        "what_changed": "U.S. Securities and Exchange Commission 於 2026-12-08 發布「SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets」。官方內文的核心事實為:「The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non-security crypto assets. It would also establish a customer protection rule specifically for non-security crypto assets.」 本報告已將官方事實與條件式市場推論分開。",
+        "why_it_matters": "這項更新可能透過政策、信用、成本或風險偏好影響美國風險資產定價,但官方內文沒有證明的方向與市場反應不會被當成事實。"
       },
       "market_impact": "medium",
-      "news_id": "news_659e5fe537f3bed91445",
+      "news_id": "news_2cc9f9cdd2abdf2161c5",
       "score_components": [
         {
           "key": "market_size_impact",
@@ -251,19 +297,19 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-08T02:53:07.625957+00:00",
-          "evidence_id": "src_08bb508623164c072bf1",
+          "accessed_at": "2026-12-08T23:58:52.197915+00:00",
+          "evidence_id": "src_06b47b1af30816c56efa",
           "evidence_role": "primary",
-          "published_at": "2026-12-07T17:09:00+00:00",
+          "published_at": "2026-12-08T14:06:33+00:00",
           "publisher": "U.S. Securities and Exchange Commission",
           "quoted_fragment": "",
           "tier": "1",
-          "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently"
+          "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
         }
       ],
-      "summary": "美國證券交易委員會(SEC)於 2026-12-07 發布「SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors」。官方起訴摘要的核心原文如下(保留英文以免規則式翻譯扭曲法律措辭):「The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of whom were retail investors in the Black community, while artificially inflating Uncle Nearest’s revenues to make the company seem more successful than it was and to meet the aggressive forecasts Fawn Weaver set for the company. According to the complaint, the Weavers used these inflated revenues to attract investors.」 公告中的 charged、alleged 或 complaint 代表監管機關提出的指控,不是法院終局認定,也不能被改寫成其他監管機關的處分或特定金融機構已出現資本問題。投資上的直接重點是涉案證券、募資或受託管理活動的法律與合規風險;後續應追蹤起訴文件、被告回應、法院裁定、追繳與罰款,而不是只依案件金額推論整個產業。",
-      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors"
+      "summary": "U.S. Securities and Exchange Commission 於 2026-12-08 發布「SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets」。本報告把官方頁面中連續、可核對的核心段落整理如下(保留英文原句,避免免費規則式翻譯改變原意):「The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non-security crypto assets. The Commission’s proposal would update the net capital, customer protection, books and records, reporting, notification, and securities count rules for broker-dealers. It would also establish a customer protection rule specifically for non-security crypto assets.」 這張卡將「已確認的官方事實」與「對市場的條件式影響」分開;若原文沒有公布數值、相關決策或後續時點,本報告不會自行補齊。對投資人而言,下一步是用同一官方來源的後續公告或數據驗證方向,而不是只根據標題下單。",
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets"
     },
     {
       "affected_sectors": [
@@ -273,7 +319,7 @@
       "attention_score": "5.6",
       "bear_case": "若後續調查顯示問題不是個案,或監理機關要求額外整改、罰款與營運限制,相關機構的成本與聲譽風險將上升。投資人會調高合規成本假設,並檢查同類業務是否也有控制缺口。",
       "bull_case": "若這次官方行動將問題限制在個案並促成可驗證的整改,市場可能下調法規尾部風險。但正面判斷需要後續公告顯示沒有擴大至更多個人、產品或機構。",
-      "event_date": "2026-12-07",
+      "event_date": "2026-12-08",
       "impact": {
         "beneficiaries": [
           {
@@ -306,11 +352,11 @@
           }
         ],
         "professional_investor_reaction": "專業投資人會先讀 SEC complaint,分清楚 allegation、被告承認事項與法院已裁定事項;再核對涉案公司的公開揭露、產品曝險、客戶贖回及是否有司法部或州級平行行動。",
-        "what_changed": "美國證券交易委員會於 2026-12-07 發布「SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme」,正式提出證券法相關指控。這改變的是案件已進入公開執法程序;指控本身仍不是法院的終局事實認定。",
+        "what_changed": "美國證券交易委員會於 2026-12-08 發布「SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets」,正式提出證券法相關指控。這改變的是案件已進入公開執法程序;指控本身仍不是法院的終局事實認定。",
         "why_it_matters": "SEC 案件可能改變涉案募資、證券發行、投資顧問或客戶資產管理活動的法律成本與信任風險。個案未必影響大盤,但若揭露同類產品或控制流程的共同缺口,估值折價與資金流出就可能擴散。"
       },
       "market_impact": "medium",
-      "news_id": "news_f87fd9f32ef2f0f34c63",
+      "news_id": "news_d5473466fa3bbb2b4468",
       "score_components": [
         {
           "key": "market_size_impact",
@@ -335,23 +381,23 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-08T02:53:07.625957+00:00",
-          "evidence_id": "src_29a8dea42d0ff0eccc66",
+          "accessed_at": "2026-12-08T23:58:52.197915+00:00",
+          "evidence_id": "src_cf3d3fcc2f9657990459",
           "evidence_role": "primary",
-          "published_at": "2026-12-07T17:58:00+00:00",
+          "published_at": "2026-12-08T12:10:05+00:00",
           "publisher": "U.S. Securities and Exchange Commission",
           "quoted_fragment": "",
           "tier": "1",
-          "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme"
+          "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american"
         }
       ],
-      "summary": "美國證券交易委員會(SEC)於 2026-12-07 發布「SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme」。官方起訴摘要的核心原文如下(保留英文以免規則式翻譯扭曲法律措辭):「The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of deposit (CDs) to defraud investors, many of whom were elderly and using retirement savings, out of more than $40 million. The SEC charged Allen C. Giltman in connection with the same scheme in 2022 and obtained a final consent judgment against him in 2025. According to the SEC's complaint, Slabenko and Giltman worked together to target investors searching online for CDs offering high interest rates.」 公告中的 charged、alleged 或 complaint 代表監管機關提出的指控,不是法院終局認定,也不能被改寫成其他監管機關的處分或特定金融機構已出現資本問題。投資上的直接重點是涉案證券、募資或受託管理活動的法律與合規風險;後續應追蹤起訴文件、被告回應、法院裁定、追繳與罰款,而不是只依案件金額推論整個產業。",
-      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme"
+      "summary": "美國證券交易委員會(SEC)於 2026-12-08 發布「SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets」。官方起訴摘要的核心原文如下(保留英文以免規則式翻譯扭曲法律措辭):「The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to hundreds of millions of dollars in investor losses. The actions include charges against alleged fraudsters based in Asia that targeted U.S. investors through ramp-and-dump schemes, securities intermediaries for making misleading representations, and public companies and an audit professional for failing to meet their obligations under the federal securities laws. The settlement is subject to court approval.」 公告中的 charged、alleged 或 complaint 代表監管機關提出的指控,不是法院終局認定,也不能被改寫成其他監管機關的處分或特定金融機構已出現資本問題。投資上的直接重點是涉案證券、募資或受託管理活動的法律與合規風險;後續應追蹤起訴文件、被告回應、法院裁定、追繳與罰款,而不是只依案件金額推論整個產業。",
+      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets"
     }
   ],
-  "report_date": "2026-12-07",
-  "report_id": "daily-market-report-2026-12-07",
+  "report_date": "2026-12-08",
+  "report_id": "daily-market-report-2026-12-08",
   "research_discovery": {
     "applications": [
       {
@@ -378,7 +424,7 @@
     "plain_explanation": "聯準會 FEDS 官方研究目錄新增「FEDS Paper: Collateral Mobility and the Lender of Last Resort」。官方摘要確認其研究範圍以「Using confidential Federal Reserve Discount Window data from March 2023, I study collateral mobility in lender-of-last-resort lending. Banks...」開頭;本報告只把它列為待驗證的研究發現,不會在未讀取模型設定、樣本期間與穩健性檢驗前,把標題推演成投資結論。",
     "sources": [
       {
-        "accessed_at": "2026-12-08T02:53:13.206307+00:00",
+        "accessed_at": "2026-12-08T23:59:01.214104+00:00",
         "evidence_id": "src_be3cde36464de46131d0",
         "evidence_role": "primary",
         "published_at": "2026-11-24T21:58:00+00:00",
@@ -394,8 +440,8 @@
   "schema_version": "1.0",
   "section_statuses": {
     "earnings": {
-      "detail": "Bounded SEC earnings coverage is degraded because the following source material was unavailable: one or more matching SEC filing documents. This is not a complete market calendar.",
-      "status": "degraded"
+      "detail": "",
+      "status": "available"
     },
     "global_macro": {
       "detail": "This run considers genuine source releases from the prior 30 calendar days for Global Macro; the selected event date remains visible.",
@@ -414,7 +460,7 @@
       "status": "available"
     }
   },
-  "source_cutoff_at": "2026-12-08T02:53:06.292081+00:00",
+  "source_cutoff_at": "2026-12-08T23:58:50.088340+00:00",
   "timezone": "America/New_York",
-  "validation_status": "degraded"
+  "validation_status": "valid"
 }
