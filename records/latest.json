@@ -5,10 +5,10 @@
     "message": "Tomorrow US market is closed. No earnings trading analysis available.",
     "next_open_session": "2026-12-14",
     "status": "market_closed",
-    "target_date": "2026-12-12",
+    "target_date": "2026-12-13",
     "universe_coverage": "not_applicable"
   },
-  "generated_at": "2026-12-11T06:29:52.688137+00:00",
+  "generated_at": "2026-12-12T06:27:14.491222+00:00",
   "global_macro": {
     "affected_assets": [
       "stocks",
@@ -56,7 +56,7 @@
     "market_impact": "high",
     "sources": [
       {
-        "accessed_at": "2026-12-11T06:29:53.844024+00:00",
+        "accessed_at": "2026-12-12T06:27:15.759819+00:00",
         "evidence_id": "src_c70b91cd356ac7cf8034",
         "evidence_role": "primary",
         "published_at": "2026-12-09T19:00:00+00:00",
@@ -71,17 +71,17 @@
     "title": "Federal Reserve issues FOMC statement"
   },
   "knowledge_refresh": {
-    "background": "成長率永遠相對於比較基準,基準異常高或低時,百分比會呈現機械性的放大或縮小。經濟統計與企業分析常用多期比較、兩年疊加或絕對水準來降低這種誤導。基期效應不表示數據無效,而是提醒讀者不要脫離起點解讀變化率。",
-    "concept": "基期效應",
-    "current_relevance": "新聞標題偏好單一同比數字,容易把低基期反彈寫成超常擴張。加入絕對水準與較長比較區間,能分辨恢復、真正新增需求與價格因素。這對週期性產業、一次性停工與促銷活動尤其重要。",
-    "example": "假設銷售從一百降到六十,第一年跌幅為百分之四十。下一年從六十回升到七十五,年增率雖達百分之二十五,仍比原始一百低百分之二十五。只寫百分之二十五成長會掩蓋尚未完全恢復的水準,因此應把三個數字一起呈現。",
-    "explanation": "同樣增加十五,若起點是六十,成長率為百分之二十五;若起點是一百,成長率只有百分之十五。百分比描述相對速度,絕對值描述實際水準,兩者回答不同問題。遇到劇烈波動後的年度比較時,至少應同時看前兩期的完整路徑。"
+    "background": "價格盈餘比、企業價值倍數與市淨率,都是把價格相對某項基本面尺度化的工具。這些倍數並非獨立於現金流模型,而是濃縮了成長、風險、資本需求與折現率假設。因此,單純把低倍數視為便宜或高倍數視為昂貴,缺少必要條件。",
+    "concept": "估值倍數是折現模型的縮寫",
+    "current_relevance": "跨公司或跨期排序很方便,但會計政策、景氣位置與資本結構差異可能扭曲表面比較。把倍數還原為隱含成長與報酬假設,可以把模糊的貴或便宜轉成可驗證問題。這也能避免把品質差異誤認為純粹定價錯誤。",
+    "example": "假設兩個業務每單位盈餘都是五,一個使用十五倍評價得到七十五,另一個使用二十五倍得到一百二十五。五十的價差不是計算錯誤,而是市場對成長、風險或盈餘持續性的假設不同。分析工作是把這些隱含假設寫出來,再檢查實際現金流是否足以支持,而非只比較倍數高低。",
+    "explanation": "倍數是一個比較起點,不是價值結論。較高倍數可能反映更持久的成長、更高資本效率或較低風險,也可能只是過度樂觀。合理比較需要使用一致口徑,並解釋倍數背後哪一項假設不同。"
   },
   "market_context": {
-    "market_status": "NYSE SESSION TODAY",
+    "market_status": "NYSE CLOSED TODAY",
     "next_open_session": "2026-12-14",
-    "previous_session": "2026-12-10",
-    "tomorrow_date": "2026-12-12",
+    "previous_session": "2026-12-11",
+    "tomorrow_date": "2026-12-13",
     "tomorrow_status": "NYSE CLOSED"
   },
   "market_news": [
@@ -94,7 +94,7 @@
       "attention_score": "8.2",
       "bear_case": "若就業同時轉弱、物價或薪資壓力卻未消退,市場將面對滾脹式下修與利率難以快速下降的雙重風險。消費循環、低品質信用與小型企業的盈利預期可能同時惡化。",
       "bull_case": "若就業、薪資與通膨組合指向需求仍穩定但價格壓力緩和,市場會往軟著陸定價移動。企業營收預期可獲得支撐,同時不必大幅上調折現率。",
-      "event_date": "2026-12-10",
+      "event_date": "2026-12-11",
       "impact": {
         "beneficiaries": [
           {
@@ -127,11 +127,11 @@
           }
         ],
         "professional_investor_reaction": "專業投資人會將當期數值與前值修訂、3 個月移動平均、勞參率與薪資分布一起比較,再用美債、美元與週期/防禦板塊的相對反應判斷是成長訊號還是利率訊號佔上風。",
-        "what_changed": "U.S. Bureau of Labor Statistics 於 2026-12-10 更新「Major Economic Indicators Latest Numbers」,提供可核對的勞動市場或物價快照。新資訊不只是單一標題,而是就業、失業、薪資與物價對經濟需求的共同訊號。",
+        "what_changed": "U.S. Bureau of Labor Statistics 於 2026-12-11 更新「Major Economic Indicators Latest Numbers」,提供可核對的勞動市場或物價快照。新資訊不只是單一標題,而是就業、失業、薪資與物價對經濟需求的共同訊號。",
         "why_it_matters": "勞動需求決定家戶所得與企業成本,並經由通膨與聯準會反應函數影響美國風險資產定價。「就業強、通膨降」與「就業弱、通膨高」對資產的含義完全不同,因此必須聯立讀取。"
       },
       "market_impact": "high",
-      "news_id": "news_5b70e88167db38e50cc8",
+      "news_id": "news_3ca60f1e71ce5f056dfe",
       "score_components": [
         {
           "key": "market_size_impact",
@@ -156,10 +156,10 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-11T06:29:53.838326+00:00",
+          "accessed_at": "2026-12-12T06:27:15.752075+00:00",
           "evidence_id": "src_73950174e730f4f35cdb",
           "evidence_role": "primary",
-          "published_at": "2026-12-10T15:37:57+00:00",
+          "published_at": "2026-12-11T15:01:02+00:00",
           "publisher": "U.S. Bureau of Labor Statistics",
           "quoted_fragment": "",
           "tier": "1",
@@ -167,7 +167,7 @@
           "url": "https://www.bls.gov/bls/"
         }
       ],
-      "summary": "U.S. Bureau of Labor Statistics 於 2026-12-10 更新「Major Economic Indicators Latest Numbers」。官方摘要中可直接核對的數值包括:消費者物價指數為 -0.1%(Nov 2026)、失業率為 4.0%(Nov 2026)。 閱讀時不能只抓一個數字:通膨決定實質購買力與利率門檻,失業率、就業增量與薪資則用來判斷需求是否仍有支撐。專業投資人會把同期趨勢、前值修訂與市場預期一起比較;未經這三步,不應將單期變動當成景氣轉折。",
+      "summary": "U.S. Bureau of Labor Statistics 於 2026-12-11 更新「Major Economic Indicators Latest Numbers」。官方摘要中可直接核對的數值包括:消費者物價指數為 -0.1%(Nov 2026)、失業率為 4.0%(Nov 2026)。 閱讀時不能只抓一個數字:通膨決定實質購買力與利率門檻,失業率、就業增量與薪資則用來判斷需求是否仍有支撐。專業投資人會把同期趨勢、前值修訂與市場預期一起比較;未經這三步,不應將單期變動當成景氣轉折。",
       "title": "Major Economic Indicators Latest Numbers"
     },
     {
@@ -241,7 +241,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-11T06:29:53.838326+00:00",
+          "accessed_at": "2026-12-12T06:27:15.752075+00:00",
           "evidence_id": "src_c70b91cd356ac7cf8034",
           "evidence_role": "primary",
           "published_at": "2026-12-09T19:00:00+00:00",
@@ -326,7 +326,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-11T06:29:53.838326+00:00",
+          "accessed_at": "2026-12-12T06:27:15.752075+00:00",
           "evidence_id": "src_8071d4d71bbe4e7a9a23",
           "evidence_role": "primary",
           "published_at": "2026-12-09T19:00:00+00:00",
@@ -341,8 +341,8 @@
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
     }
   ],
-  "report_date": "2026-12-11",
-  "report_id": "daily-market-report-2026-12-11",
+  "report_date": "2026-12-12",
+  "report_id": "daily-market-report-2026-12-12",
   "research_discovery": {
     "applications": [
       {
@@ -363,24 +363,24 @@
       }
     ],
     "changed_belief": "可用價值在於把論文提出的假設轉成可觀測、可回測的指標;是否有效必須由原文方法、資料修訂與樣本外結果共同決定。",
-    "discovered_on": "2026-11-24",
-    "discovery_id": "research_4ff02b74216f14dc0ca8",
+    "discovered_on": "2026-12-11",
+    "discovery_id": "research_377ee7aeda4197a5fbf1",
     "impact": null,
-    "plain_explanation": "聯準會 FEDS 官方研究目錄新增「FEDS Paper: Collateral Mobility and the Lender of Last Resort」。官方摘要確認其研究範圍以「Using confidential Federal Reserve Discount Window data from March 2023, I study collateral mobility in lender-of-last-resort lending. Banks...」開頭;本報告只把它列為待驗證的研究發現,不會在未讀取模型設定、樣本期間與穩健性檢驗前,把標題推演成投資結論。",
+    "plain_explanation": "聯準會 FEDS 官方研究目錄新增「FEDS Paper: Is the Neutral Rate Recoverable from the Yield Curve?」。官方摘要確認其研究範圍以「We present intuitive arguments and empirical evidence that the Treasury yield curve contains a substantial amount of information...」開頭;本報告只把它列為待驗證的研究發現,不會在未讀取模型設定、樣本期間與穩健性檢驗前,把標題推演成投資結論。",
     "sources": [
       {
-        "accessed_at": "2026-12-11T06:29:53.921287+00:00",
-        "evidence_id": "src_be3cde36464de46131d0",
+        "accessed_at": "2026-12-12T06:27:15.878106+00:00",
+        "evidence_id": "src_febb6487625f083defaa",
         "evidence_role": "primary",
-        "published_at": "2026-11-24T21:58:00+00:00",
+        "published_at": "2026-12-11T20:10:00+00:00",
         "publisher": "Federal Reserve",
         "quoted_fragment": "",
         "tier": "1",
-        "title": "FEDS Paper: Collateral Mobility and the Lender of Last Resort",
-        "url": "https://www.federalreserve.gov/econres/feds/collateral-mobility-and-the-lender-of-last-resort.htm"
+        "title": "FEDS Paper: Is the Neutral Rate Recoverable from the Yield Curve?",
+        "url": "https://www.federalreserve.gov/econres/feds/is-the-neutral-rate-recoverable-from-the-yield-curve.htm"
       }
     ],
-    "title": "FEDS Paper: Collateral Mobility and the Lender of Last Resort"
+    "title": "FEDS Paper: Is the Neutral Rate Recoverable from the Yield Curve?"
   },
   "schema_version": "1.0",
   "section_statuses": {
@@ -405,7 +405,7 @@
       "status": "available"
     }
   },
-  "source_cutoff_at": "2026-12-11T06:29:52.688137+00:00",
+  "source_cutoff_at": "2026-12-12T06:27:14.491222+00:00",
   "timezone": "America/New_York",
   "validation_status": "valid"
 }
