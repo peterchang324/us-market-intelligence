@@ -1,14 +1,43 @@
 {
   "earnings": {
     "candidates": [],
-    "confirmed_events": [],
-    "message": "Tomorrow US market is closed. No earnings trading analysis available.",
-    "next_open_session": "2026-12-14",
-    "status": "market_closed",
-    "target_date": "2026-12-13",
-    "universe_coverage": "not_applicable"
+    "confirmed_events": [
+      {
+        "announced_on": "2026-12-08",
+        "cik": "0001715925",
+        "company_name": "MindWalk Holdings Corp.",
+        "conference_call_at": "2026-12-14T22:00:00+00:00",
+        "confirmation_basis": "scheduled_results_release",
+        "confirmation_summary": "SEC EDGAR 中的公司公告明確安排在目標日公布財務結果:MindWalk Holdings Corp.(HYFT)的目標日為 2026-12-14。公告同時確認業績發布時間為 17:00 ET。另外,電話會議安排在 17:00 ET;這是會議時間,不會被冒充為業績發布時間。此記錄只證明公司已向 SEC 提交這項安排;它不提供分析師共識、價格反應或全市場完整涵蓋。",
+        "event_id": "earnings_event_a7b43006fd5765d775db",
+        "form": "6-K",
+        "release_timing": "after_market",
+        "release_timing_label": "Confirmed release: 2026-12-14T22:00:00+00:00",
+        "scheduled_release_at": "2026-12-14T22:00:00+00:00",
+        "sources": [
+          {
+            "accessed_at": "2026-12-13T05:08:24.099125+00:00",
+            "evidence_id": "src_c9cd4bf41bc39a7c12d8",
+            "evidence_role": "primary",
+            "published_at": "2026-12-08T00:00:00+00:00",
+            "publisher": "U.S. Securities and Exchange Commission",
+            "quoted_fragment": "",
+            "tier": "1",
+            "title": "MindWalk Holdings Corp. 6-K issuer announcement (0001193125-26-490467)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1715925/000119312526490467/hyft-ex99_1.htm"
+          }
+        ],
+        "target_date": "2026-12-14",
+        "ticker": "HYFT"
+      }
+    ],
+    "message": "Issuer announcements in recent SEC 8-K and 6-K filings confirm one or more events for the target date. Coverage is bounded, not a complete market calendar; scoring and price-direction predictions are omitted without supporting data.",
+    "next_open_session": "",
+    "status": "confirmed_events_available",
+    "target_date": "2026-12-14",
+    "universe_coverage": "bounded_research"
   },
-  "generated_at": "2026-12-12T06:27:14.491222+00:00",
+  "generated_at": "2026-12-13T05:08:18.272195+00:00",
   "global_macro": {
     "affected_assets": [
       "stocks",
@@ -53,10 +82,10 @@
       "what_changed": "Federal Reserve 於 2026-12-09 發布「Federal Reserve issues FOMC statement」;聯準會公開了新一份政策會議紀錄。與當天決議相比,紀錄新增的資訊是委員對通膨持續性、勞動市場與後續緊縮條件的分歧。",
       "why_it_matters": "政策路徑是全球跨資產定價的折現率起點。即使本次利率沒變,只要市場上調未來升息或推遲降息機率,美債、美元、股票估值與商品就可以同時重新定價。"
     },
-    "market_impact": "high",
+    "market_impact": "medium",
     "sources": [
       {
-        "accessed_at": "2026-12-12T06:27:15.759819+00:00",
+        "accessed_at": "2026-12-13T05:08:19.233720+00:00",
         "evidence_id": "src_c70b91cd356ac7cf8034",
         "evidence_role": "primary",
         "published_at": "2026-12-09T19:00:00+00:00",
@@ -71,18 +100,18 @@
     "title": "Federal Reserve issues FOMC statement"
   },
   "knowledge_refresh": {
-    "background": "價格盈餘比、企業價值倍數與市淨率,都是把價格相對某項基本面尺度化的工具。這些倍數並非獨立於現金流模型,而是濃縮了成長、風險、資本需求與折現率假設。因此,單純把低倍數視為便宜或高倍數視為昂貴,缺少必要條件。",
-    "concept": "估值倍數是折現模型的縮寫",
-    "current_relevance": "跨公司或跨期排序很方便,但會計政策、景氣位置與資本結構差異可能扭曲表面比較。把倍數還原為隱含成長與報酬假設,可以把模糊的貴或便宜轉成可驗證問題。這也能避免把品質差異誤認為純粹定價錯誤。",
-    "example": "假設兩個業務每單位盈餘都是五,一個使用十五倍評價得到七十五,另一個使用二十五倍得到一百二十五。五十的價差不是計算錯誤,而是市場對成長、風險或盈餘持續性的假設不同。分析工作是把這些隱含假設寫出來,再檢查實際現金流是否足以支持,而非只比較倍數高低。",
-    "explanation": "倍數是一個比較起點,不是價值結論。較高倍數可能反映更持久的成長、更高資本效率或較低風險,也可能只是過度樂觀。合理比較需要使用一致口徑,並解釋倍數背後哪一項假設不同。"
+    "background": "許多經濟與營運變數會受競爭、產能與政策反應拉回長期範圍,形成均值回歸。但技術、制度或商業模式改變也可能讓舊平均失效,這稱為結構斷裂。時間序列分析的核心難題之一,就是判斷偏離是暫時衝擊還是新常態。",
+    "concept": "均值回歸與結構斷裂",
+    "current_relevance": "估值與獲利預測常依賴歷史區間,一旦錯判結構,模型會產生看似精確但方向錯誤的結果。設置兩套可觀測條件,可讓研究同時保留回歸與斷裂的可能性。隨資料累積逐步更新,比一開始武斷選邊更符合證據。",
+    "example": "假設某業務長期毛利率為百分之二十,因一次性原料短缺降到百分之十五。若供應恢復且定價能力不變,回到舊平均有合理機制;若新競爭者永久壓低售價,舊平均可能已失效。後續應比較原料成本、售價與市占各自的變化,而不是僅憑百分之十五本身下結論。",
+    "explanation": "均值回歸假設產生舊平均的機制仍然存在,結構斷裂則表示機制已改變。不能只因數字低於歷史平均就預測反彈,也不能只因近期趨勢延續就宣告永久改變。需要檢查競爭格局、成本曲線、規則與客戶行為是否出現可持續變化。"
   },
   "market_context": {
     "market_status": "NYSE CLOSED TODAY",
     "next_open_session": "2026-12-14",
     "previous_session": "2026-12-11",
-    "tomorrow_date": "2026-12-13",
-    "tomorrow_status": "NYSE CLOSED"
+    "tomorrow_date": "2026-12-14",
+    "tomorrow_status": "NYSE SESSION"
   },
   "market_news": [
     {
@@ -156,7 +185,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-12T06:27:15.752075+00:00",
+          "accessed_at": "2026-12-13T05:08:19.226516+00:00",
           "evidence_id": "src_73950174e730f4f35cdb",
           "evidence_role": "primary",
           "published_at": "2026-12-11T15:01:02+00:00",
@@ -241,7 +270,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-12T06:27:15.752075+00:00",
+          "accessed_at": "2026-12-13T05:08:19.226516+00:00",
           "evidence_id": "src_c70b91cd356ac7cf8034",
           "evidence_role": "primary",
           "published_at": "2026-12-09T19:00:00+00:00",
@@ -326,7 +355,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-12T06:27:15.752075+00:00",
+          "accessed_at": "2026-12-13T05:08:19.226516+00:00",
           "evidence_id": "src_8071d4d71bbe4e7a9a23",
           "evidence_role": "primary",
           "published_at": "2026-12-09T19:00:00+00:00",
@@ -341,8 +370,8 @@
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
     }
   ],
-  "report_date": "2026-12-12",
-  "report_id": "daily-market-report-2026-12-12",
+  "report_date": "2026-12-13",
+  "report_id": "daily-market-report-2026-12-13",
   "research_discovery": {
     "applications": [
       {
@@ -369,7 +398,7 @@
     "plain_explanation": "聯準會 FEDS 官方研究目錄新增「FEDS Paper: Is the Neutral Rate Recoverable from the Yield Curve?」。官方摘要確認其研究範圍以「We present intuitive arguments and empirical evidence that the Treasury yield curve contains a substantial amount of information...」開頭;本報告只把它列為待驗證的研究發現,不會在未讀取模型設定、樣本期間與穩健性檢驗前,把標題推演成投資結論。",
     "sources": [
       {
-        "accessed_at": "2026-12-12T06:27:15.878106+00:00",
+        "accessed_at": "2026-12-13T05:08:24.144483+00:00",
         "evidence_id": "src_febb6487625f083defaa",
         "evidence_role": "primary",
         "published_at": "2026-12-11T20:10:00+00:00",
@@ -385,8 +414,8 @@
   "schema_version": "1.0",
   "section_statuses": {
     "earnings": {
-      "detail": "",
-      "status": "available"
+      "detail": "Bounded SEC earnings coverage is degraded because the following source material was unavailable: one or more matching SEC filing documents. This is not a complete market calendar.",
+      "status": "degraded"
     },
     "global_macro": {
       "detail": "This run considers genuine source releases from the prior 30 calendar days for Global Macro; the selected event date remains visible.",
@@ -405,7 +434,7 @@
       "status": "available"
     }
   },
-  "source_cutoff_at": "2026-12-12T06:27:14.491222+00:00",
+  "source_cutoff_at": "2026-12-13T05:08:18.272195+00:00",
   "timezone": "America/New_York",
-  "validation_status": "valid"
+  "validation_status": "degraded"
 }
