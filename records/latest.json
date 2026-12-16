@@ -5,10 +5,10 @@
     "message": "The bounded SEC filing scan did not find an issuer-confirmed event for the target date. This does not mean that no company reports earnings.",
     "next_open_session": "",
     "status": "no_confirmed_events_in_bounded_scan",
-    "target_date": "2026-12-16",
+    "target_date": "2026-12-17",
     "universe_coverage": "bounded_research"
   },
-  "generated_at": "2026-12-15T10:42:24.589309+00:00",
+  "generated_at": "2026-12-16T06:25:42.343461+00:00",
   "global_macro": {
     "affected_assets": [
       "stocks",
@@ -56,7 +56,7 @@
     "market_impact": "medium",
     "sources": [
       {
-        "accessed_at": "2026-12-15T10:42:25.539187+00:00",
+        "accessed_at": "2026-12-16T06:25:43.683662+00:00",
         "evidence_id": "src_c70b91cd356ac7cf8034",
         "evidence_role": "primary",
         "published_at": "2026-12-09T19:00:00+00:00",
@@ -71,17 +71,17 @@
     "title": "Federal Reserve issues FOMC statement"
   },
   "knowledge_refresh": {
-    "background": "統計風險模型常以價格波動衡量不確定性,因為它可觀測且便於比較。基本面研究則更關注資本永久受損,例如現金流消失、負債違約或資產被迫折價出售。兩種風險相關但不相同,任一單一指標都無法完整取代另一種。",
-    "concept": "波動不等於永久損失",
-    "current_relevance": "如果只追求低歷史波動,可能忽略流動性差或估價不頻繁造成的假性穩定。如果把每次價格下跌都視為永久損失,又可能混淆資訊更新與經濟價值摧毀。結合市場與基本面風險,能讓風險敘事更接近真正承受的後果。",
-    "example": "假設資產甲一年內在九十到一百一十之間波動,但契約現金流與資產負債表未變。資產乙價格長期維持一百,卻有五十的短期負債和僅二十的可用現金,且主要收入中斷。甲的可見波動較高,乙的永久損失風險卻可能更大,顯示兩種尺度不能互換。",
-    "explanation": "波動描述價格在一段期間內上下移動多大,永久損失描述可回收經濟價值是否實質減少。高波動可能只是估值意見快速改變,低波動也可能掩蓋延後認列的信用問題。分析時要把市場價格路徑和底層現金流、槓桿及流動性分開檢查。"
+    "background": "百分比損失以原始本金為基礎,而復原漲幅以較小的剩餘本金為基礎。因此損失越深,回到起點所需的百分比增幅會非線性增加。這種幾何不對稱是資本保存與風險控制的基本數學。",
+    "concept": "回撤與復原的不對稱",
+    "current_relevance": "深度回撤會消耗時間、流動性與承受風險的能力,可能迫使原本長期的計畫提前中止。只看最終平均結果,容易忽略途中是否存在無法實際承受的資本缺口。把回撤轉換成所需復原幅度,能更直觀呈現下行風險的成本。",
+    "example": "假設資本從一百下跌百分之三十後剩七十。要從七十回到一百,需要增加三十,也就是相對七十上升約百分之四十二點九。若下跌百分之五十後只剩五十,復原幅度更升到百分之一百,顯示損失越深越難彌補。",
+    "explanation": "跌幅為百分之若干後,復原幅度等於一除以一減跌幅,再扣除一。損失一半後需要翻倍才能回本,而不是上升同樣的百分之五十。所以比較策略時,最大回撤和復原時間通常比單純平均報酬更有資訊。"
   },
   "market_context": {
     "market_status": "NYSE SESSION TODAY",
-    "next_open_session": "2026-12-16",
-    "previous_session": "2026-12-14",
-    "tomorrow_date": "2026-12-16",
+    "next_open_session": "2026-12-17",
+    "previous_session": "2026-12-15",
+    "tomorrow_date": "2026-12-17",
     "tomorrow_status": "NYSE SESSION"
   },
   "market_news": [
@@ -94,7 +94,7 @@
       "attention_score": "8.2",
       "bear_case": "若就業同時轉弱、物價或薪資壓力卻未消退,市場將面對滾脹式下修與利率難以快速下降的雙重風險。消費循環、低品質信用與小型企業的盈利預期可能同時惡化。",
       "bull_case": "若就業、薪資與通膨組合指向需求仍穩定但價格壓力緩和,市場會往軟著陸定價移動。企業營收預期可獲得支撐,同時不必大幅上調折現率。",
-      "event_date": "2026-12-11",
+      "event_date": "2026-12-15",
       "impact": {
         "beneficiaries": [
           {
@@ -127,11 +127,11 @@
           }
         ],
         "professional_investor_reaction": "專業投資人會將當期數值與前值修訂、3 個月移動平均、勞參率與薪資分布一起比較,再用美債、美元與週期/防禦板塊的相對反應判斷是成長訊號還是利率訊號佔上風。",
-        "what_changed": "U.S. Bureau of Labor Statistics 於 2026-12-11 更新「Major Economic Indicators Latest Numbers」,提供可核對的勞動市場或物價快照。新資訊不只是單一標題,而是就業、失業、薪資與物價對經濟需求的共同訊號。",
+        "what_changed": "U.S. Bureau of Labor Statistics 於 2026-12-15 更新「Major Economic Indicators Latest Numbers」,提供可核對的勞動市場或物價快照。新資訊不只是單一標題,而是就業、失業、薪資與物價對經濟需求的共同訊號。",
         "why_it_matters": "勞動需求決定家戶所得與企業成本,並經由通膨與聯準會反應函數影響美國風險資產定價。「就業強、通膨降」與「就業弱、通膨高」對資產的含義完全不同,因此必須聯立讀取。"
       },
       "market_impact": "high",
-      "news_id": "news_3ca60f1e71ce5f056dfe",
+      "news_id": "news_f96eaef8fb1365617e49",
       "score_components": [
         {
           "key": "market_size_impact",
@@ -156,10 +156,10 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-15T10:42:25.533490+00:00",
+          "accessed_at": "2026-12-16T06:25:43.677275+00:00",
           "evidence_id": "src_73950174e730f4f35cdb",
           "evidence_role": "primary",
-          "published_at": "2026-12-11T15:01:02+00:00",
+          "published_at": "2026-12-15T13:32:47+00:00",
           "publisher": "U.S. Bureau of Labor Statistics",
           "quoted_fragment": "",
           "tier": "1",
@@ -167,7 +167,7 @@
           "url": "https://www.bls.gov/bls/"
         }
       ],
-      "summary": "U.S. Bureau of Labor Statistics 於 2026-12-11 更新「Major Economic Indicators Latest Numbers」。官方摘要中可直接核對的數值包括:消費者物價指數為 -0.1%(Nov 2026)、失業率為 4.0%(Nov 2026)。 閱讀時不能只抓一個數字:通膨決定實質購買力與利率門檻,失業率、就業增量與薪資則用來判斷需求是否仍有支撐。專業投資人會把同期趨勢、前值修訂與市場預期一起比較;未經這三步,不應將單期變動當成景氣轉折。",
+      "summary": "U.S. Bureau of Labor Statistics 於 2026-12-15 更新「Major Economic Indicators Latest Numbers」。官方摘要中可直接核對的數值包括:消費者物價指數為 -0.1%(Nov 2026)、失業率為 4.0%(Nov 2026)。 閱讀時不能只抓一個數字:通膨決定實質購買力與利率門檻,失業率、就業增量與薪資則用來判斷需求是否仍有支撐。專業投資人會把同期趨勢、前值修訂與市場預期一起比較;未經這三步,不應將單期變動當成景氣轉折。",
       "title": "Major Economic Indicators Latest Numbers"
     },
     {
@@ -241,7 +241,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-15T10:42:25.533490+00:00",
+          "accessed_at": "2026-12-16T06:25:43.677275+00:00",
           "evidence_id": "src_c70b91cd356ac7cf8034",
           "evidence_role": "primary",
           "published_at": "2026-12-09T19:00:00+00:00",
@@ -326,7 +326,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-15T10:42:25.533490+00:00",
+          "accessed_at": "2026-12-16T06:25:43.677275+00:00",
           "evidence_id": "src_8071d4d71bbe4e7a9a23",
           "evidence_role": "primary",
           "published_at": "2026-12-09T19:00:00+00:00",
@@ -341,8 +341,8 @@
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
     }
   ],
-  "report_date": "2026-12-15",
-  "report_id": "daily-market-report-2026-12-15",
+  "report_date": "2026-12-16",
+  "report_id": "daily-market-report-2026-12-16",
   "research_discovery": {
     "applications": [
       {
@@ -369,7 +369,7 @@
     "plain_explanation": "聯準會 FEDS 官方研究目錄新增「FEDS Paper: The Iron Rations of the Banking System: Liquid Asset Requirements, Buffers, and Usability」。官方摘要確認其研究範圍以「We study how banks manage their liquid reserves in normal times and amid shocks using novel bank-level data...」開頭;本報告只把它列為待驗證的研究發現,不會在未讀取模型設定、樣本期間與穩健性檢驗前,把標題推演成投資結論。",
     "sources": [
       {
-        "accessed_at": "2026-12-15T10:42:27.479213+00:00",
+        "accessed_at": "2026-12-16T06:25:48.149588+00:00",
         "evidence_id": "src_17db47818ec7dff2cf52",
         "evidence_role": "primary",
         "published_at": "2026-12-14T18:30:00+00:00",
@@ -405,7 +405,7 @@
       "status": "available"
     }
   },
-  "source_cutoff_at": "2026-12-15T10:42:24.589309+00:00",
+  "source_cutoff_at": "2026-12-16T06:25:42.343461+00:00",
   "timezone": "America/New_York",
   "validation_status": "degraded"
 }
