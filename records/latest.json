@@ -2,13 +2,13 @@
   "earnings": {
     "candidates": [],
     "confirmed_events": [],
-    "message": "The bounded SEC filing scan did not find an issuer-confirmed event for the target date. This does not mean that no company reports earnings.",
-    "next_open_session": "",
-    "status": "no_confirmed_events_in_bounded_scan",
-    "target_date": "2026-12-18",
-    "universe_coverage": "bounded_research"
+    "message": "Tomorrow US market is closed. No earnings trading analysis available.",
+    "next_open_session": "2026-12-21",
+    "status": "market_closed",
+    "target_date": "2026-12-19",
+    "universe_coverage": "not_applicable"
   },
-  "generated_at": "2026-12-17T18:17:20.110293+00:00",
+  "generated_at": "2026-12-18T18:01:23.423413+00:00",
   "global_macro": {
     "affected_assets": [
       "stocks",
@@ -56,7 +56,7 @@
     "market_impact": "medium",
     "sources": [
       {
-        "accessed_at": "2026-12-17T18:17:20.843449+00:00",
+        "accessed_at": "2026-12-18T18:01:24.651725+00:00",
         "evidence_id": "src_c70b91cd356ac7cf8034",
         "evidence_role": "primary",
         "published_at": "2026-12-09T19:00:00+00:00",
@@ -71,18 +71,18 @@
     "title": "Federal Reserve issues FOMC statement"
   },
   "knowledge_refresh": {
-    "background": "專業風險管理把看法強度與資本曝險分開,因為判斷正確也不代表結果路徑可承受。風險預算先設定單一情境可容忍的資本損失,再反推曝險規模。這種方法的核心是承認機率與損失幅度都存在估計誤差。",
-    "concept": "風險預算與部位大小",
-    "current_relevance": "高度確信的敘事仍可能因時點、路徑或未知事件而失敗。用風險預算約束規模,可以避免單一判斷錯誤主導整體資本結果。明示壓力假設也讓後續檢討能區分模型錯誤與超出設定範圍的事件。",
-    "example": "假設分析用資本為一百,單一情境的可容忍損失設定為二,而壓力情境估計曝險會損失百分之二十。以二除以零點二,得到的曝險上限為十。若另一項曝險在同一壓力情境也會損失二,就必須合併計算,不能把兩份風險預算各自當成獨立。",
-    "explanation": "部位大小應同時考慮信心、潛在損失、相關性與流動性,而不是只看預期報酬。簡化計算可用可容忍損失除以壓力情境下的單位損失。結果只是風險上限的起點,還要檢查多個曝險是否在同一情境下同時受損。"
+    "background": "事件研究用明確時間點和觀察視窗,估計特定消息附近的異常變化。方法的有效性依賴事件時間準確、比較基準合理,以及視窗內沒有重大混雜資訊。它能提供因果線索,但不能自動證明所有同期變化都由該事件造成。",
+    "concept": "事件視窗與因果限制",
+    "current_relevance": "即時資訊密集時,同一天的價格變動很少只有一個可能原因。精確時間戳與混雜事件清單,可防止研究者事後挑選最方便的敘事。對自動化報告而言,明示因果限制尤其重要,因為簡短摘要容易把時間先後誤寫成因果。",
+    "example": "假設公告在下午兩點發布,相關價格在兩點到兩點十分變動百分之三,而大盤同期變動百分之零點五。粗略異常變化為百分之二點五,但兩點零五分又公布另一項產業數據。因此可以說事件視窗內出現相對變動,卻不能把全部百分之二點五確定歸因於第一份公告。",
+    "explanation": "先固定事件何時公開,再選擇足以捕捉反應但不過度納入其他消息的視窗。接著比較實際變化與市場或同類基準下原本可能出現的變化。若同時有其他公告,就要降低因果語氣或設法分離影響。"
   },
   "market_context": {
     "market_status": "NYSE SESSION TODAY",
-    "next_open_session": "2026-12-18",
-    "previous_session": "2026-12-16",
-    "tomorrow_date": "2026-12-18",
-    "tomorrow_status": "NYSE SESSION"
+    "next_open_session": "2026-12-21",
+    "previous_session": "2026-12-17",
+    "tomorrow_date": "2026-12-19",
+    "tomorrow_status": "NYSE CLOSED"
   },
   "market_news": [
     {
@@ -94,7 +94,7 @@
       "attention_score": "8.2",
       "bear_case": "若就業同時轉弱、物價或薪資壓力卻未消退,市場將面對滾脹式下修與利率難以快速下降的雙重風險。消費循環、低品質信用與小型企業的盈利預期可能同時惡化。",
       "bull_case": "若就業、薪資與通膨組合指向需求仍穩定但價格壓力緩和,市場會往軟著陸定價移動。企業營收預期可獲得支撐,同時不必大幅上調折現率。",
-      "event_date": "2026-12-17",
+      "event_date": "2026-12-18",
       "impact": {
         "beneficiaries": [
           {
@@ -127,11 +127,11 @@
           }
         ],
         "professional_investor_reaction": "專業投資人會將當期數值與前值修訂、3 個月移動平均、勞參率與薪資分布一起比較,再用美債、美元與週期/防禦板塊的相對反應判斷是成長訊號還是利率訊號佔上風。",
-        "what_changed": "U.S. Bureau of Labor Statistics 於 2026-12-17 更新「Major Economic Indicators Latest Numbers」,提供可核對的勞動市場或物價快照。新資訊不只是單一標題,而是就業、失業、薪資與物價對經濟需求的共同訊號。",
+        "what_changed": "U.S. Bureau of Labor Statistics 於 2026-12-18 更新「Major Economic Indicators Latest Numbers」,提供可核對的勞動市場或物價快照。新資訊不只是單一標題,而是就業、失業、薪資與物價對經濟需求的共同訊號。",
         "why_it_matters": "勞動需求決定家戶所得與企業成本,並經由通膨與聯準會反應函數影響美國風險資產定價。「就業強、通膨降」與「就業弱、通膨高」對資產的含義完全不同,因此必須聯立讀取。"
       },
       "market_impact": "high",
-      "news_id": "news_9dbe63c4d6eca8bb6ba9",
+      "news_id": "news_33a4579eecb27e9b75e5",
       "score_components": [
         {
           "key": "market_size_impact",
@@ -156,10 +156,10 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-17T18:17:20.838625+00:00",
+          "accessed_at": "2026-12-18T18:01:24.643447+00:00",
           "evidence_id": "src_73950174e730f4f35cdb",
           "evidence_role": "primary",
-          "published_at": "2026-12-17T13:30:36+00:00",
+          "published_at": "2026-12-18T15:02:04+00:00",
           "publisher": "U.S. Bureau of Labor Statistics",
           "quoted_fragment": "",
           "tier": "1",
@@ -167,7 +167,7 @@
           "url": "https://www.bls.gov/bls/"
         }
       ],
-      "summary": "U.S. Bureau of Labor Statistics 於 2026-12-17 更新「Major Economic Indicators Latest Numbers」。官方摘要中可直接核對的數值包括:消費者物價指數為 -0.1%(Nov 2026)、失業率為 4.0%(Nov 2026)。 閱讀時不能只抓一個數字:通膨決定實質購買力與利率門檻,失業率、就業增量與薪資則用來判斷需求是否仍有支撐。專業投資人會把同期趨勢、前值修訂與市場預期一起比較;未經這三步,不應將單期變動當成景氣轉折。",
+      "summary": "U.S. Bureau of Labor Statistics 於 2026-12-18 更新「Major Economic Indicators Latest Numbers」。官方摘要中可直接核對的數值包括:消費者物價指數為 -0.1%(Nov 2026)、失業率為 4.0%(Nov 2026)。 閱讀時不能只抓一個數字:通膨決定實質購買力與利率門檻,失業率、就業增量與薪資則用來判斷需求是否仍有支撐。專業投資人會把同期趨勢、前值修訂與市場預期一起比較;未經這三步,不應將單期變動當成景氣轉折。",
       "title": "Major Economic Indicators Latest Numbers"
     },
     {
@@ -241,7 +241,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-17T18:17:20.838625+00:00",
+          "accessed_at": "2026-12-18T18:01:24.643447+00:00",
           "evidence_id": "src_c70b91cd356ac7cf8034",
           "evidence_role": "primary",
           "published_at": "2026-12-09T19:00:00+00:00",
@@ -326,7 +326,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-17T18:17:20.838625+00:00",
+          "accessed_at": "2026-12-18T18:01:24.643447+00:00",
           "evidence_id": "src_8071d4d71bbe4e7a9a23",
           "evidence_role": "primary",
           "published_at": "2026-12-09T19:00:00+00:00",
@@ -341,8 +341,8 @@
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
     }
   ],
-  "report_date": "2026-12-17",
-  "report_id": "daily-market-report-2026-12-17",
+  "report_date": "2026-12-18",
+  "report_id": "daily-market-report-2026-12-18",
   "research_discovery": {
     "applications": [
       {
@@ -369,7 +369,7 @@
     "plain_explanation": "聯準會 FEDS 官方研究目錄新增「FEDS Paper: The Main Monetary Policy Shock」。官方摘要確認其研究範圍以「We propose a novel procedure to identify a main monetary policy (MMP) shock as the linear combination of...」開頭;本報告只把它列為待驗證的研究發現,不會在未讀取模型設定、樣本期間與穩健性檢驗前,把標題推演成投資結論。",
     "sources": [
       {
-        "accessed_at": "2026-12-17T18:17:21.154552+00:00",
+        "accessed_at": "2026-12-18T18:01:24.697225+00:00",
         "evidence_id": "src_6cdc939feabf155e8259",
         "evidence_role": "primary",
         "published_at": "2026-12-17T16:58:00+00:00",
@@ -385,8 +385,8 @@
   "schema_version": "1.0",
   "section_statuses": {
     "earnings": {
-      "detail": "Bounded SEC earnings coverage is degraded because the following source material was unavailable: SEC filing search. This is not a complete market calendar.",
-      "status": "degraded"
+      "detail": "",
+      "status": "available"
     },
     "global_macro": {
       "detail": "This run considers genuine source releases from the prior 30 calendar days for Global Macro; the selected event date remains visible.",
@@ -405,7 +405,7 @@
       "status": "available"
     }
   },
-  "source_cutoff_at": "2026-12-17T18:17:20.110293+00:00",
+  "source_cutoff_at": "2026-12-18T18:01:23.423413+00:00",
   "timezone": "America/New_York",
-  "validation_status": "degraded"
+  "validation_status": "valid"
 }
