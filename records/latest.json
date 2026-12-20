@@ -2,13 +2,13 @@
   "earnings": {
     "candidates": [],
     "confirmed_events": [],
-    "message": "Tomorrow US market is closed. No earnings trading analysis available.",
-    "next_open_session": "2026-12-21",
-    "status": "market_closed",
-    "target_date": "2026-12-20",
-    "universe_coverage": "not_applicable"
+    "message": "The bounded SEC filing scan did not find an issuer-confirmed event for the target date. This does not mean that no company reports earnings.",
+    "next_open_session": "",
+    "status": "no_confirmed_events_in_bounded_scan",
+    "target_date": "2026-12-21",
+    "universe_coverage": "bounded_research"
   },
-  "generated_at": "2026-12-19T17:30:25.735952+00:00",
+  "generated_at": "2026-12-20T17:39:42.776053+00:00",
   "global_macro": {
     "affected_assets": [
       "stocks",
@@ -56,7 +56,7 @@
     "market_impact": "medium",
     "sources": [
       {
-        "accessed_at": "2026-12-19T17:30:26.732602+00:00",
+        "accessed_at": "2026-12-20T17:39:43.775205+00:00",
         "evidence_id": "src_c70b91cd356ac7cf8034",
         "evidence_role": "primary",
         "published_at": "2026-12-09T19:00:00+00:00",
@@ -71,18 +71,18 @@
     "title": "Federal Reserve issues FOMC statement"
   },
   "knowledge_refresh": {
-    "background": "情境規劃源自面對高度不確定環境時,不把單一路徑誤當成完整預測。專業分析通常建立基準、上行與下行情境,並為每條路徑設定關鍵假設。路標則把抽象敘事轉成日後可觀測、可反證的證據。",
-    "concept": "情境分析與可觀測路標",
-    "current_relevance": "單點預測會隱藏不確定性,也容易讓使用者忽略低機率但高影響的結果。情境與路標能把爭議聚焦在假設,而不是只爭論最後數字。它也為日後檢討保留清楚紀錄,判斷錯誤究竟發生在機率、傳導還是資料解讀。",
-    "example": "假設基準情境機率為百分之五十、上行情境百分之三十、下行情境百分之二十,對應結果分別為一百、一百三十與六十。機率加權結果是五十加三十九再加十二,合計一百零一。若先行指標明確轉弱,可把部分權重移向下行情境,但必須記錄是哪個路標觸發更新。",
-    "explanation": "情境不是三個任意數字,而是三套內部一致的因果鏈。每套情境應說明哪些驅動因子改變、如何傳導,以及哪些指標會先出現。當路標出現時再更新權重,比每次新聞後重寫整個故事更有紀律。"
+    "background": "反身性描述參與者的信念不只反映現實,也可能透過行動反過來改變現實。金融條件、抵押品價值與融資能力特別容易形成正向或負向回饋。這使市場結果有時不是外部基本面的被動投影,而是系統互動的一部分。",
+    "concept": "反身性與回饋循環",
+    "current_relevance": "線性模型常假設外部衝擊造成單向結果,因而低估系統內部的放大或自我修正。辨認回饋節點能指出哪些資產負債表、契約或行為指標應優先監控。同時設定循環中止條件,可避免把短期趨勢無限外推。",
+    "example": "假設資產價值從一百降到八十,貸款契約要求抵押覆蓋率至少一點二五倍。原本八十的負債剛好由一百資產覆蓋,資產降到八十後覆蓋率只剩一倍,因而觸發補繳或出售。被迫出售若再壓低資產價值,就形成價格、抵押與賣壓的負向回饋循環。",
+    "explanation": "價格上升可能改善融資能力,新增資金又支持擴張與價格;價格下降時同一鏈條也可能反向運作。回饋循環需要實際傳導管道,例如抵押條款、贖回機制或客戶信心。沒有可辨認的管道時,反身性只是一個故事,不能取代證據。"
   },
   "market_context": {
     "market_status": "NYSE CLOSED TODAY",
     "next_open_session": "2026-12-21",
     "previous_session": "2026-12-18",
-    "tomorrow_date": "2026-12-20",
-    "tomorrow_status": "NYSE CLOSED"
+    "tomorrow_date": "2026-12-21",
+    "tomorrow_status": "NYSE SESSION"
   },
   "market_news": [
     {
@@ -156,7 +156,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-19T17:30:26.726076+00:00",
+          "accessed_at": "2026-12-20T17:39:43.771036+00:00",
           "evidence_id": "src_73950174e730f4f35cdb",
           "evidence_role": "primary",
           "published_at": "2026-12-18T15:02:04+00:00",
@@ -241,7 +241,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-19T17:30:26.726076+00:00",
+          "accessed_at": "2026-12-20T17:39:43.771036+00:00",
           "evidence_id": "src_c70b91cd356ac7cf8034",
           "evidence_role": "primary",
           "published_at": "2026-12-09T19:00:00+00:00",
@@ -326,7 +326,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-19T17:30:26.726076+00:00",
+          "accessed_at": "2026-12-20T17:39:43.771036+00:00",
           "evidence_id": "src_8071d4d71bbe4e7a9a23",
           "evidence_role": "primary",
           "published_at": "2026-12-09T19:00:00+00:00",
@@ -341,8 +341,8 @@
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
     }
   ],
-  "report_date": "2026-12-19",
-  "report_id": "daily-market-report-2026-12-19",
+  "report_date": "2026-12-20",
+  "report_id": "daily-market-report-2026-12-20",
   "research_discovery": {
     "applications": [
       {
@@ -369,7 +369,7 @@
     "plain_explanation": "聯準會 FEDS 官方研究目錄新增「FEDS Paper: The Main Monetary Policy Shock」。官方摘要確認其研究範圍以「We propose a novel procedure to identify a main monetary policy (MMP) shock as the linear combination of...」開頭;本報告只把它列為待驗證的研究發現,不會在未讀取模型設定、樣本期間與穩健性檢驗前,把標題推演成投資結論。",
     "sources": [
       {
-        "accessed_at": "2026-12-19T17:30:26.895055+00:00",
+        "accessed_at": "2026-12-20T17:39:48.624656+00:00",
         "evidence_id": "src_6cdc939feabf155e8259",
         "evidence_role": "primary",
         "published_at": "2026-12-17T16:58:00+00:00",
@@ -405,7 +405,7 @@
       "status": "available"
     }
   },
-  "source_cutoff_at": "2026-12-19T17:30:25.735952+00:00",
+  "source_cutoff_at": "2026-12-20T17:39:42.776053+00:00",
   "timezone": "America/New_York",
   "validation_status": "valid"
 }
