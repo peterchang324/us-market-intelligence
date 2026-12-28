@@ -5,10 +5,10 @@
     "message": "The bounded SEC filing scan did not find an issuer-confirmed event for the target date. This does not mean that no company reports earnings.",
     "next_open_session": "",
     "status": "no_confirmed_events_in_bounded_scan",
-    "target_date": "2026-12-28",
+    "target_date": "2026-12-29",
     "universe_coverage": "bounded_research"
   },
-  "generated_at": "2026-12-27T18:24:58.805506+00:00",
+  "generated_at": "2026-12-28T23:16:44.663545+00:00",
   "global_macro": {
     "affected_assets": [
       "stocks",
@@ -56,7 +56,7 @@
     "market_impact": "low",
     "sources": [
       {
-        "accessed_at": "2026-12-27T18:24:59.986721+00:00",
+        "accessed_at": "2026-12-28T23:16:46.201363+00:00",
         "evidence_id": "src_c70b91cd356ac7cf8034",
         "evidence_role": "primary",
         "published_at": "2026-12-09T19:00:00+00:00",
@@ -71,17 +71,17 @@
     "title": "Federal Reserve issues FOMC statement"
   },
   "knowledge_refresh": {
-    "background": "銀行與企業分析長期區分短期付款能力和長期資產負債是否健全。前者是流動性問題,後者是償付能力問題,兩者可能同時發生,也可能只出現其中一種。許多危機處理失敗,源於把暫時現金缺口和資產不足混為一談。",
-    "concept": "流動性與償付能力",
-    "current_relevance": "融資期限縮短時,小小的時間錯配就可能放大成信心問題。分清兩者有助於判斷需要的是短期資金橋接、資產出售,還是更根本的資本重整。研究報告若只寫現金餘額或淨資產其中一項,往往無法完整描述風險。",
-    "example": "假設一家公司可實現資產為一百二十、總負債為一百,但本週現金只有二。若本週到期付款為八,它在帳面上仍具償付能力,卻有六的流動性缺口。若主要資產只能以九十出售,問題便從付款時間錯配轉為資產不足,處理方式也會改變。",
-    "explanation": "流動性關心資產能否及時且低折價地變成現金,償付能力則比較可實現資產價值與總負債。一個主體可能資產大於負債,卻因現金到期錯配而無法準時付款。也可能帳上現金充足,但長期負債最終仍超過可回收資產。"
+    "background": "信用市場用相對無風險基準的額外殖利率,衡量承擔借款人風險所需的補償。這個利差不只包含預期違約損失,也可能反映流動性、風險厭惡與市場技術因素。因此利差是風險價格,而不是違約機率的直接讀數。",
+    "concept": "信用利差與違約補償",
+    "current_relevance": "企業融資成本由基準利率與信用利差共同決定,只看其中一項可能誤判壓力。利差也能補充股票市場敘事,因為債權人更直接關注下行保護和現金償付。不過,把短期流動性衝擊直接當成永久信用惡化,同樣可能造成錯誤結論。",
+    "example": "假設五年期公司債殖利率為百分之六,同期限基準殖利率為百分之四,信用利差就是兩百個基點。若公司債升至百分之七而基準維持百分之四,利差擴大到三百個基點。新增的一百個基點是信用與流動性補償上升,仍需更多證據才能判定其中有多少來自違約風險。",
+    "explanation": "信用利差等於信用工具殖利率減去可比較期限的基準殖利率。利差擴大表示額外補償提高,但原因可能是基本面轉弱,也可能只是交易流動性下降。判讀時要同時檢查違約率、回收率假設與市場供需。"
   },
   "market_context": {
-    "market_status": "NYSE CLOSED TODAY",
-    "next_open_session": "2026-12-28",
+    "market_status": "NYSE SESSION TODAY",
+    "next_open_session": "2026-12-29",
     "previous_session": "2026-12-24",
-    "tomorrow_date": "2026-12-28",
+    "tomorrow_date": "2026-12-29",
     "tomorrow_status": "NYSE SESSION"
   },
   "market_news": [
@@ -156,7 +156,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-27T18:24:59.920658+00:00",
+          "accessed_at": "2026-12-28T23:16:45.985414+00:00",
           "evidence_id": "src_73950174e730f4f35cdb",
           "evidence_role": "primary",
           "published_at": "2026-12-18T15:02:04+00:00",
@@ -240,7 +240,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-27T18:24:59.920658+00:00",
+          "accessed_at": "2026-12-28T23:16:45.985414+00:00",
           "evidence_id": "src_a77a318d4810a5d7a76d",
           "evidence_role": "primary",
           "published_at": "2026-12-21T16:52:41+00:00",
@@ -313,7 +313,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-27T18:24:59.920658+00:00",
+          "accessed_at": "2026-12-28T23:16:45.985414+00:00",
           "evidence_id": "src_8535609eb44d93fab66f",
           "evidence_role": "primary",
           "published_at": "2026-12-18T21:12:39+00:00",
@@ -328,8 +328,8 @@
       "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)"
     }
   ],
-  "report_date": "2026-12-27",
-  "report_id": "daily-market-report-2026-12-27",
+  "report_date": "2026-12-28",
+  "report_id": "daily-market-report-2026-12-28",
   "research_discovery": {
     "applications": [
       {
@@ -350,30 +350,30 @@
       }
     ],
     "changed_belief": "可用價值在於把論文提出的假設轉成可觀測、可回測的指標;是否有效必須由原文方法、資料修訂與樣本外結果共同決定。",
-    "discovered_on": "2026-12-17",
-    "discovery_id": "research_dfa9c732b52314235024",
+    "discovered_on": "2026-12-28",
+    "discovery_id": "research_02a29650da9531df76cf",
     "impact": null,
-    "plain_explanation": "聯準會 FEDS 官方研究目錄新增「FEDS Paper: The Main Monetary Policy Shock」。官方摘要確認其研究範圍以「We propose a novel procedure to identify a main monetary policy (MMP) shock as the linear combination of...」開頭;本報告只把它列為待驗證的研究發現,不會在未讀取模型設定、樣本期間與穩健性檢驗前,把標題推演成投資結論。",
+    "plain_explanation": "聯準會 FEDS 官方研究目錄新增「FEDS Paper: When Stimulus Shows Up: Measurement and the Micro-Macro Consumption Puzzle」。官方摘要確認其研究範圍以「We assess whether aggregate spending following major U.S. fiscal stimulus events is consistent with micro-based estimates of the...」開頭;本報告只把它列為待驗證的研究發現,不會在未讀取模型設定、樣本期間與穩健性檢驗前,把標題推演成投資結論。",
     "sources": [
       {
-        "accessed_at": "2026-12-27T18:25:03.041729+00:00",
-        "evidence_id": "src_6cdc939feabf155e8259",
+        "accessed_at": "2026-12-28T23:16:48.371270+00:00",
+        "evidence_id": "src_253495d0ee8cc67dcb7c",
         "evidence_role": "primary",
-        "published_at": "2026-12-17T16:58:00+00:00",
+        "published_at": "2026-12-28T14:15:00+00:00",
         "publisher": "Federal Reserve",
         "quoted_fragment": "",
         "tier": "1",
-        "title": "FEDS Paper: The Main Monetary Policy Shock",
-        "url": "https://www.federalreserve.gov/econres/feds/the-main-monetary-policy-shock.htm"
+        "title": "FEDS Paper: When Stimulus Shows Up: Measurement and the Micro-Macro Consumption Puzzle",
+        "url": "https://www.federalreserve.gov/econres/feds/when-stimulus-shows-up-measurement-and-the-micro-macro-consumption-puzzle.htm"
       }
     ],
-    "title": "FEDS Paper: The Main Monetary Policy Shock"
+    "title": "FEDS Paper: When Stimulus Shows Up: Measurement and the Micro-Macro Consumption Puzzle"
   },
   "schema_version": "1.0",
   "section_statuses": {
     "earnings": {
-      "detail": "",
-      "status": "available"
+      "detail": "Bounded SEC earnings coverage is degraded because the following source material was unavailable: SEC filing search. This is not a complete market calendar.",
+      "status": "degraded"
     },
     "global_macro": {
       "detail": "This run considers genuine source releases from the prior 30 calendar days for Global Macro; the selected event date remains visible.",
@@ -392,7 +392,7 @@
       "status": "available"
     }
   },
-  "source_cutoff_at": "2026-12-27T18:24:58.805506+00:00",
+  "source_cutoff_at": "2026-12-28T23:16:44.663545+00:00",
   "timezone": "America/New_York",
-  "validation_status": "valid"
+  "validation_status": "degraded"
 }
