@@ -5,10 +5,10 @@
     "message": "The bounded SEC filing scan did not find an issuer-confirmed event for the target date. This does not mean that no company reports earnings.",
     "next_open_session": "",
     "status": "no_confirmed_events_in_bounded_scan",
-    "target_date": "2026-12-30",
+    "target_date": "2026-12-31",
     "universe_coverage": "bounded_research"
   },
-  "generated_at": "2026-12-29T20:41:48.426909+00:00",
+  "generated_at": "2026-12-30T20:08:48.985872+00:00",
   "global_macro": {
     "affected_assets": [
       "stocks",
@@ -16,8 +16,8 @@
       "usd",
       "commodities"
     ],
-    "event_date": "2026-12-09",
-    "event_id": "macro_3349ccc90b751e5b258f",
+    "event_date": "2026-12-30",
+    "event_id": "macro_10ddba7407e1a31d738a",
     "impact": {
       "beneficiaries": [
         {
@@ -50,38 +50,49 @@
         }
       ],
       "professional_investor_reaction": "利率團隊會先將紀錄與原始會後聲明逐項比較,拆出「委員分歧」與「經濟預測」的新資訊;然後通過 OIS/聯邦基金期貨、2 年期美債、實質利率和美元即時反應,確認訊號是否已被定價。",
-      "what_changed": "Federal Reserve 於 2026-12-09 發布「Federal Reserve issues FOMC statement」;聯準會公開了新一份政策會議紀錄。與當天決議相比,紀錄新增的資訊是委員對通膨持續性、勞動市場與後續緊縮條件的分歧。",
+      "what_changed": "Federal Reserve 於 2026-12-30 發布「Minutes of the Federal Open Market Committee, December 8-9, 2026」;聯準會公開了新一份政策會議紀錄。與當天決議相比,紀錄新增的資訊是委員對通膨持續性、勞動市場與後續緊縮條件的分歧。",
       "why_it_matters": "政策路徑是全球跨資產定價的折現率起點。即使本次利率沒變,只要市場上調未來升息或推遲降息機率,美債、美元、股票估值與商品就可以同時重新定價。"
     },
-    "market_impact": "low",
+    "market_impact": "high",
     "sources": [
       {
-        "accessed_at": "2026-12-29T20:41:49.222470+00:00",
-        "evidence_id": "src_c70b91cd356ac7cf8034",
+        "accessed_at": "2026-12-30T20:08:50.020378+00:00",
+        "evidence_id": "src_f7e80376b19335952806",
         "evidence_role": "primary",
-        "published_at": "2026-12-09T19:00:00+00:00",
+        "published_at": "2026-12-30T19:00:00+00:00",
         "publisher": "Federal Reserve",
         "quoted_fragment": "",
         "tier": "1",
-        "title": "Federal Reserve issues FOMC statement",
-        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+      },
+      {
+        "accessed_at": "2026-12-30T20:08:50.020378+00:00",
+        "evidence_id": "src_833bc12ac570fc39920b",
+        "evidence_role": "primary",
+        "published_at": "2026-12-30T19:00:00+00:00",
+        "publisher": "Federal Reserve",
+        "quoted_fragment": "",
+        "tier": "1",
+        "title": "Federal Open Market Committee meeting minutes",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
       }
     ],
-    "summary": "聯準會於 2026-12-09 公布「Federal Reserve issues FOMC statement」的官方紀錄。官方發布頁證實會議紀錄已公開,但本次可用內文並未提供足以重建投票、利率區間與委員分歧的細節。此類紀錄的重點不是公布日本身,而是委員對通膨、就業與增長的權衡是否改變。在沒有完整與會者意見前,不應將「公布紀錄」本身解讀成偏鷹或偏鴿。市場真正需要重新定價的,是下一次會議前的通膨路徑與政策分歧,而不是只看新聞標題。跨資產傳導上,利率路徑會先改變美債殖利率與實質折現率,再影響股票估值和信用利差;美國利差若擴大通常支撐美元,而美元與實質利率同向上行往往壓抑無息商品。",
-    "title": "Federal Reserve issues FOMC statement"
+    "summary": "聯準會於 2026-12-30 公布「Minutes of the Federal Open Market Committee, December 8-9, 2026」的官方紀錄。官方發布頁證實會議紀錄已公開,但本次可用內文並未提供足以重建投票、利率區間與委員分歧的細節。紀錄將通膨仍高於 2% 目標、勞動市場大致穩定、經濟活動仍在擴張並列,顯示政策兩難是「成長尚可」與「價格壓力未解」同時存在。在沒有完整與會者意見前,不應將「公布紀錄」本身解讀成偏鷹或偏鴿。市場真正需要重新定價的,是下一次會議前的通膨路徑與政策分歧,而不是只看新聞標題。跨資產傳導上,利率路徑會先改變美債殖利率與實質折現率,再影響股票估值和信用利差;美國利差若擴大通常支撐美元,而美元與實質利率同向上行往往壓抑無息商品。",
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026"
   },
   "knowledge_refresh": {
-    "background": "成本會計把支出分為隨產量變動的變動成本與短期較固定的固定成本。固定成本占比越高,收入的小幅變化越可能造成營業利益的大幅變化。這種由成本結構產生的敏感度,稱為營運槓桿。",
-    "concept": "營運槓桿",
-    "current_relevance": "兩家收入成長相同的企業,可能因成本結構不同而出現完全不同的獲利彈性。營運槓桿也會隨產能利用率、租約安排與自動化程度改變,不能只用產業標籤推斷。把固定與變動成本拆開,能讓情境分析更接近實際現金結果。",
-    "example": "假設收入為一百、變動成本六十、固定成本三十,營業利益就是十。若收入下降百分之十且變動成本同比下降,收入變九十、變動成本五十四、固定成本仍為三十,利益只剩六。收入減少一成卻使利益減少四成,差距就是營運槓桿的效果。",
-    "explanation": "收入先支付變動成本,剩餘的貢獻毛利再覆蓋固定成本。固定成本一旦被覆蓋,新增收入可能快速轉成利益;反過來,收入下降時固定成本不會同步消失。所以分析成長時,必須同時問收入變化會如何穿透到利潤。"
+    "background": "借款能讓企業用較少權益控制較多資產,也把固定利息義務加入現金流結構。傳統信用分析因此關注負債比率、到期分布與利息保障倍數。財務槓桿會放大權益結果,但不會自動改善底層資產的經濟性。",
+    "concept": "財務槓桿與利息保障",
+    "current_relevance": "槓桿風險往往在再融資或獲利下滑時才集中顯現,因此平均年度數字可能太平滑。分析保障倍數並搭配到期時間,可以辨認壓力何時可能成為實際現金需求。這也有助於區分短期會計波動與真正的契約約束。",
+    "example": "假設息稅前利益為十二、年度利息為四,利息保障倍數是三倍。若利益降到九而利息不變,保障倍數會降到二點二五倍。負債本金雖然沒有增加,吸收額外衝擊的利益緩衝卻已縮小四分之一。",
+    "explanation": "利息保障倍數通常以息稅前利益除以利息支出,衡量營運利益覆蓋固定融資成本的餘裕。倍數下降可能來自獲利減少、利率上升或負債增加。同一負債水準在穩定現金流與高度週期現金流下,風險意義並不相同。"
   },
   "market_context": {
     "market_status": "NYSE SESSION TODAY",
-    "next_open_session": "2026-12-30",
-    "previous_session": "2026-12-28",
-    "tomorrow_date": "2026-12-30",
+    "next_open_session": "2026-12-31",
+    "previous_session": "2026-12-29",
+    "tomorrow_date": "2026-12-31",
     "tomorrow_status": "NYSE SESSION"
   },
   "market_news": [
@@ -94,7 +105,7 @@
       "attention_score": "8.2",
       "bear_case": "若就業同時轉弱、物價或薪資壓力卻未消退,市場將面對滾脹式下修與利率難以快速下降的雙重風險。消費循環、低品質信用與小型企業的盈利預期可能同時惡化。",
       "bull_case": "若就業、薪資與通膨組合指向需求仍穩定但價格壓力緩和,市場會往軟著陸定價移動。企業營收預期可獲得支撐,同時不必大幅上調折現率。",
-      "event_date": "2026-12-18",
+      "event_date": "2026-12-30",
       "impact": {
         "beneficiaries": [
           {
@@ -127,11 +138,11 @@
           }
         ],
         "professional_investor_reaction": "專業投資人會將當期數值與前值修訂、3 個月移動平均、勞參率與薪資分布一起比較,再用美債、美元與週期/防禦板塊的相對反應判斷是成長訊號還是利率訊號佔上風。",
-        "what_changed": "U.S. Bureau of Labor Statistics 於 2026-12-18 更新「Major Economic Indicators Latest Numbers」,提供可核對的勞動市場或物價快照。新資訊不只是單一標題,而是就業、失業、薪資與物價對經濟需求的共同訊號。",
+        "what_changed": "U.S. Bureau of Labor Statistics 於 2026-12-30 更新「Major Economic Indicators Latest Numbers」,提供可核對的勞動市場或物價快照。新資訊不只是單一標題,而是就業、失業、薪資與物價對經濟需求的共同訊號。",
         "why_it_matters": "勞動需求決定家戶所得與企業成本,並經由通膨與聯準會反應函數影響美國風險資產定價。「就業強、通膨降」與「就業弱、通膨高」對資產的含義完全不同,因此必須聯立讀取。"
       },
       "market_impact": "high",
-      "news_id": "news_33a4579eecb27e9b75e5",
+      "news_id": "news_eb872f8314167ac55a79",
       "score_components": [
         {
           "key": "market_size_impact",
@@ -156,10 +167,10 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-29T20:41:49.165812+00:00",
+          "accessed_at": "2026-12-30T20:08:50.010514+00:00",
           "evidence_id": "src_73950174e730f4f35cdb",
           "evidence_role": "primary",
-          "published_at": "2026-12-18T15:02:04+00:00",
+          "published_at": "2026-12-30T15:02:04+00:00",
           "publisher": "U.S. Bureau of Labor Statistics",
           "quoted_fragment": "",
           "tier": "1",
@@ -167,8 +178,104 @@
           "url": "https://www.bls.gov/bls/"
         }
       ],
-      "summary": "U.S. Bureau of Labor Statistics 於 2026-12-18 更新「Major Economic Indicators Latest Numbers」。官方摘要中可直接核對的數值包括:消費者物價指數為 -0.1%(Nov 2026)、失業率為 4.0%(Nov 2026)。 閱讀時不能只抓一個數字:通膨決定實質購買力與利率門檻,失業率、就業增量與薪資則用來判斷需求是否仍有支撐。專業投資人會把同期趨勢、前值修訂與市場預期一起比較;未經這三步,不應將單期變動當成景氣轉折。",
+      "summary": "U.S. Bureau of Labor Statistics 於 2026-12-30 更新「Major Economic Indicators Latest Numbers」。官方摘要中可直接核對的數值包括:消費者物價指數為 -0.1%(Nov 2026)、失業率為 4.0%(Nov 2026)。 閱讀時不能只抓一個數字:通膨決定實質購買力與利率門檻,失業率、就業增量與薪資則用來判斷需求是否仍有支撐。專業投資人會把同期趨勢、前值修訂與市場預期一起比較;未經這三步,不應將單期變動當成景氣轉折。",
       "title": "Major Economic Indicators Latest Numbers"
+    },
+    {
+      "affected_sectors": [
+        "Financials",
+        "Real Estate",
+        "Technology"
+      ],
+      "attention_score": "7.8",
+      "bear_case": "若通膨停滯、分歧擴大或後續委員發言強化升息門檻,短端利率與實質利率可能再上移。估值依賴遠期現金流的成長股、高槓桿借款人與長久期債券會承受較大壓力。",
+      "bull_case": "若後續通膨數據放緩、會議分歧沒有擴大,市場可能將紀錄解讀為聯準會有空間維持而非追加緊縮。這會壓低尾部升息風險,對長久期資產、住宅敏感板塊與信用利差較有利。",
+      "event_date": "2026-12-30",
+      "impact": {
+        "beneficiaries": [
+          {
+            "kind": "named_entity",
+            "name": "美國短期國債與美元現金工具",
+            "rationale": "若政策利率維持高檔或升息機率增加,前端收益率和美國利差支撐可能延長。"
+          },
+          {
+            "kind": "named_entity",
+            "name": "存款成本重定價較慢的大型銀行",
+            "rationale": "在放款收益率先上升、存款 beta 滞後的條件下,部分淨利差業務可能受益。"
+          }
+        ],
+        "indicators_to_monitor_next": [
+          "2 年期美債殖利率、聯邦基金期貨與下次會議的隱含利率機率",
+          "核心 PCE、CPI 服務項、薪資成長與中長期通膨預期",
+          "美元指數、10 年期實質利率與長久期股相對大盤的表現",
+          "後續聯準會委員發言是否重複紀錄中的緊縮門檻與風險判斷"
+        ],
+        "losers": [
+          {
+            "kind": "named_entity",
+            "name": "長久期科技與高估值成長股",
+            "rationale": "未來現金流比重高,實質利率上移會對現值與估值倍數形成較大壓力。"
+          },
+          {
+            "kind": "named_entity",
+            "name": "高槓桿房地產與浮動利率借款人",
+            "rationale": "再融資成本與利息負擔對高利率維持時間特別敏感。"
+          }
+        ],
+        "professional_investor_reaction": "利率團隊會先將紀錄與原始會後聲明逐項比較,拆出「委員分歧」與「經濟預測」的新資訊;然後通過 OIS/聯邦基金期貨、2 年期美債、實質利率和美元即時反應,確認訊號是否已被定價。",
+        "what_changed": "Federal Reserve 於 2026-12-30 發布「Minutes of the Federal Open Market Committee, December 8-9, 2026」;聯準會公開了新一份政策會議紀錄。與當天決議相比,紀錄新增的資訊是委員對通膨持續性、勞動市場與後續緊縮條件的分歧。",
+        "why_it_matters": "政策路徑是美國風險資產定價的折現率起點。即使本次利率沒變,只要市場上調未來升息或推遲降息機率,美債、美元、股票估值與商品就可以同時重新定價。"
+      },
+      "market_impact": "high",
+      "news_id": "news_10ddba7407e1a31d738a",
+      "score_components": [
+        {
+          "key": "market_size_impact",
+          "value": "8.0"
+        },
+        {
+          "key": "earnings_impact",
+          "value": "6.0"
+        },
+        {
+          "key": "macro_importance",
+          "value": "9.0"
+        },
+        {
+          "key": "sector_influence",
+          "value": "8.0"
+        },
+        {
+          "key": "short_term_trading_relevance",
+          "value": "8.0"
+        }
+      ],
+      "sources": [
+        {
+          "accessed_at": "2026-12-30T20:08:50.010514+00:00",
+          "evidence_id": "src_f7e80376b19335952806",
+          "evidence_role": "primary",
+          "published_at": "2026-12-30T19:00:00+00:00",
+          "publisher": "Federal Reserve",
+          "quoted_fragment": "",
+          "tier": "1",
+          "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+        },
+        {
+          "accessed_at": "2026-12-30T20:08:50.010514+00:00",
+          "evidence_id": "src_833bc12ac570fc39920b",
+          "evidence_role": "primary",
+          "published_at": "2026-12-30T19:00:00+00:00",
+          "publisher": "Federal Reserve",
+          "quoted_fragment": "",
+          "tier": "1",
+          "title": "Federal Open Market Committee meeting minutes",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+        }
+      ],
+      "summary": "聯準會於 2026-12-30 公布「Minutes of the Federal Open Market Committee, December 8-9, 2026」的官方紀錄。官方發布頁證實會議紀錄已公開,但本次可用內文並未提供足以重建投票、利率區間與委員分歧的細節。紀錄將通膨仍高於 2% 目標、勞動市場大致穩定、經濟活動仍在擴張並列,顯示政策兩難是「成長尚可」與「價格壓力未解」同時存在。在沒有完整與會者意見前,不應將「公布紀錄」本身解讀成偏鷹或偏鴿。市場真正需要重新定價的,是下一次會議前的通膨路徑與政策分歧,而不是只看新聞標題。",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026"
     },
     {
       "affected_sectors": [
@@ -229,7 +336,7 @@
       ],
       "sources": [
         {
-          "accessed_at": "2026-12-29T20:41:49.165812+00:00",
+          "accessed_at": "2026-12-30T20:08:50.010514+00:00",
           "evidence_id": "src_cb0d6ad059f51e71b735",
           "evidence_role": "primary",
           "published_at": "2026-12-29T19:00:00+00:00",
@@ -242,94 +349,10 @@
       ],
       "summary": "Federal Reserve 於 2026-12-29 發布「Agencies release annual asset-size thresholds under Community Reinvestment Act regulations」。本報告把官方頁面中連續、可核對的核心段落整理如下(保留英文原句,避免免費規則式翻譯改變原意):「The Federal Reserve Board and the Federal Deposit Insurance Corporation today announced the 2027 updated Community Reinvestment Act (CRA) \"small bank\" and \"intermediate small bank\" asset-size thresholds under their currently applicable CRA regulations. The CRA regulations establish the framework and criteria by which the relevant agencies assess a financial institution's record of meeting the credit needs of its entire community, including low- and moderate-income neighborhoods, consistent with safe and sound operations. Financial institutions are evaluated under different CRA examination procedures based upon their asset-size classification.」 這張卡將「已確認的官方事實」與「對市場的條件式影響」分開;若原文沒有公布數值、相關決策或後續時點,本報告不會自行補齊。對投資人而言,下一步是用同一官方來源的後續公告或數據驗證方向,而不是只根據標題下單。",
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations"
-    },
-    {
-      "affected_sectors": [
-        "Financials",
-        "Capital Markets"
-      ],
-      "attention_score": "5.6",
-      "bear_case": "若後續調查顯示問題不是個案,或監理機關要求額外整改、罰款與營運限制,相關機構的成本與聲譽風險將上升。投資人會調高合規成本假設,並檢查同類業務是否也有控制缺口。",
-      "bull_case": "若這次官方行動將問題限制在個案並促成可驗證的整改,市場可能下調法規尾部風險。但正面判斷需要後續公告顯示沒有擴大至更多個人、產品或機構。",
-      "event_date": "2026-12-21",
-      "impact": {
-        "beneficiaries": [
-          {
-            "kind": "named_entity",
-            "name": "受證券法與資訊揭露制度保護的投資人",
-            "rationale": "公開起訴文件可增加案件事實、涉案產品與救濟要求的可核查性。"
-          },
-          {
-            "kind": "named_entity",
-            "name": "具透明費用與強健合規控制的同業",
-            "rationale": "若投資人提高對揭露、託管與銷售行為的要求,控制較完整的業者相對風險可能下降。"
-          }
-        ],
-        "indicators_to_monitor_next": [
-          "SEC complaint 的具體法律請求、涉案期間、產品、金額與被告答辯",
-          "法院禁令、資產凍結、追繳、民事罰款及和解是否實際發生",
-          "涉案或相似業者的資金流、客戶揭露、8-K/10-Q 法律程序與合規整改",
-          "其他監管或執法機關是否就同一事實採取平行行動"
-        ],
-        "losers": [
-          {
-            "kind": "named_entity",
-            "name": "公告中被 SEC 起訴的個人與實體",
-            "rationale": "即使案件尚未判決,公開訴訟仍會帶來抗辯成本、業務限制與聲譽壓力。"
-          },
-          {
-            "kind": "named_entity",
-            "name": "與涉案產品或控制流程高度相似的業者",
-            "rationale": "若後續文件顯示問題具有共通性,同業可能面臨更嚴格審查、資金流出或合規成本上升。"
-          }
-        ],
-        "professional_investor_reaction": "專業投資人會先讀 SEC complaint,分清楚 allegation、被告承認事項與法院已裁定事項;再核對涉案公司的公開揭露、產品曝險、客戶贖回及是否有司法部或州級平行行動。",
-        "what_changed": "美國證券交易委員會於 2026-12-21 發布「SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme」,正式提出證券法相關指控。這改變的是案件已進入公開執法程序;指控本身仍不是法院的終局事實認定。",
-        "why_it_matters": "SEC 案件可能改變涉案募資、證券發行、投資顧問或客戶資產管理活動的法律成本與信任風險。個案未必影響大盤,但若揭露同類產品或控制流程的共同缺口,估值折價與資金流出就可能擴散。"
-      },
-      "market_impact": "medium",
-      "news_id": "news_d144468f08b11c6d7b4a",
-      "score_components": [
-        {
-          "key": "market_size_impact",
-          "value": "5.0"
-        },
-        {
-          "key": "earnings_impact",
-          "value": "5.0"
-        },
-        {
-          "key": "macro_importance",
-          "value": "5.0"
-        },
-        {
-          "key": "sector_influence",
-          "value": "7.0"
-        },
-        {
-          "key": "short_term_trading_relevance",
-          "value": "6.0"
-        }
-      ],
-      "sources": [
-        {
-          "accessed_at": "2026-12-29T20:41:49.165812+00:00",
-          "evidence_id": "src_a77a318d4810a5d7a76d",
-          "evidence_role": "primary",
-          "published_at": "2026-12-21T16:52:41+00:00",
-          "publisher": "U.S. Securities and Exchange Commission",
-          "quoted_fragment": "",
-          "tier": "1",
-          "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
-        }
-      ],
-      "summary": "美國證券交易委員會(SEC)於 2026-12-21 發布「SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme」。本次只能核對 SEC 的發布動作與案件標題,無法安全重建起訴書細節。 公告中的 charged、alleged 或 complaint 代表監管機關提出的指控,不是法院終局認定,也不能被改寫成其他監管機關的處分或特定金融機構已出現資本問題。投資上的直接重點是涉案證券、募資或受託管理活動的法律與合規風險;後續應追蹤起訴文件、被告回應、法院裁定、追繳與罰款,而不是只依案件金額推論整個產業。",
-      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme"
     }
   ],
-  "report_date": "2026-12-29",
-  "report_id": "daily-market-report-2026-12-29",
+  "report_date": "2026-12-30",
+  "report_id": "daily-market-report-2026-12-30",
   "research_discovery": {
     "applications": [
       {
@@ -356,7 +379,7 @@
     "plain_explanation": "聯準會 FEDS 官方研究目錄新增「FEDS Paper: Entrepreneurial Risk-Taking, Young Firm Dynamics, and Aggregate Implications」。官方摘要確認其研究範圍以「This paper shows that entrepreneurs' labor market outside options are a key determinant of firm dynamics. I develop...」開頭;本報告只把它列為待驗證的研究發現,不會在未讀取模型設定、樣本期間與穩健性檢驗前,把標題推演成投資結論。",
     "sources": [
       {
-        "accessed_at": "2026-12-29T20:41:58.236791+00:00",
+        "accessed_at": "2026-12-30T20:08:51.059340+00:00",
         "evidence_id": "src_482979c773f9702d575e",
         "evidence_role": "primary",
         "published_at": "2026-12-29T16:45:00+00:00",
@@ -372,7 +395,7 @@
   "schema_version": "1.0",
   "section_statuses": {
     "earnings": {
-      "detail": "Bounded SEC earnings coverage is degraded because the following source material was unavailable: one or more matching SEC filing documents. This is not a complete market calendar.",
+      "detail": "Bounded SEC earnings coverage is degraded because the following source material was unavailable: SEC filing search. This is not a complete market calendar.",
       "status": "degraded"
     },
     "global_macro": {
@@ -392,7 +415,7 @@
       "status": "available"
     }
   },
-  "source_cutoff_at": "2026-12-29T20:41:48.426909+00:00",
+  "source_cutoff_at": "2026-12-30T20:08:48.985872+00:00",
   "timezone": "America/New_York",
   "validation_status": "degraded"
 }
